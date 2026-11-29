@@ -1,4 +1,4 @@
-# Updated: 2026-11-28 23:22 UTC | Domains: 5601 | Source version: 20261129004413-73dfb43
+# Updated: 2026-11-29 23:42 UTC | Domains: 5616 | Source version: 20261130005039-2936f02
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 027dir.com
@@ -41,6 +41,7 @@
 123.sogou.com
 123cha.com
 12551-1311572332.cos.ap-shanghai.myqcloud.com
+126.cn
 129esrd5q5.com
 1500020991.vodplayer.wxamedia.com
 1500022744.vodplayer.wxamedia.com
@@ -204,6 +205,7 @@ a.mfcad.net
 a.munters.cn
 a.nowscore.com
 a.oh100.com
+a.qunzou.com
 a.rohde-schwarz.com.cn
 a.tiyuxiu.com
 a.wifi33.com
@@ -274,6 +276,7 @@ ad-cdn.qingting.fm
 ad-cdn.qtfm.cn
 ad-cmp.hismarttv.com
 ad-collect.hzyoka.com
+ad-download.hismarttv.com
 ad-drs-ipv6.52qumao.com
 ad-drs.52qumao.com
 ad-feedback.youku.com
@@ -388,6 +391,7 @@ ad.us.sinaimg.cn
 ad.v3mh.com
 ad.v6.kuaishou.com
 ad.weibo.com
+ad.weplayer.cc
 ad.winrar.com.cn
 ad.xhey.top
 ad.ximalaya.com
@@ -442,6 +446,7 @@ adfunlink.com
 adfuture.cn
 adgame.waimai.meituan.com
 adhdsb.cn
+adidas-gazelle.fr
 adim.pinduoduo.com
 adimage.bwton.com
 adimage.bwton.com.w.kunluncan.com
@@ -761,6 +766,7 @@ ai.bioon.com
 aicleaner.shouji.360.cn
 aihaoduo.cn
 aiseet.aa.atianqi.com
+aisnj.cn
 aivaylaco.com
 aiwanma99.com
 aiwei365.net
@@ -1209,7 +1215,6 @@ baifendian.com
 baihuwang.com
 baixing.com
 bakbitionb.com
-balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
 banana.le.com
 banmamedia.com
 baycode.cn
@@ -1354,6 +1359,7 @@ bugly.chujingapp.com
 bugly.djigate.com
 bugly.qcloud.com
 bugly.qq.com
+bugly.weplayer.cc
 build-flex-ttg-dpgzqjmv7a1i.edgeone.dev
 buildnowandeployprogram-dpkxx50ris3x.edgeone.dev
 bun1.dayi.org.cn
@@ -1363,7 +1369,6 @@ buyalwansolar.shop
 buynaturium.shop
 bvmlt.top
 bws.airwallex.com
-bxsnews.com
 by.dyq.cn
 by.tv.global.mi.com
 byscy.cn
@@ -1412,7 +1417,6 @@ cdgtw3.guapaijia.com
 cdn-ad.wtzw.com
 cdn-ads.oss-cn-shanghai.aliyuncs.com
 cdn-exp-sg-recommend.pt.xiaomi.com
-cdn-new-ad.wtzw.com
 cdn-plugin-sync-upgrade-juui.hismarttv.com
 cdn.exp.xiaomi.com
 cdn.fds.api.xiaomi.com
@@ -1538,6 +1542,7 @@ code.ditiezu.net
 code.geonamebase.com
 code.wenbanzhu.com
 coffeeplantco.shop
+coletelor-fancorier.my
 collect-ca.moomoobull.com.eo.dnse2.com
 collect-my.moomoobull.com.eo.dnse2.com
 collect-sg.moomoobull.com.eo.dnse2.com
@@ -1554,6 +1559,7 @@ collector.szlcsc.com
 comm.app.autohome.com.cn
 commdata.v.qq.com
 commercial.shouji.360.cn
+common-sentry-api.mihoyo.com.w.kunluncan.com
 commondata.oss-cn-hangzhou.aliyuncs.com
 conf-cn.dc.heytapmobi.com
 conf-eu.dc.heytapmobi.com
@@ -1623,6 +1629,7 @@ cre.dp.sina.cn
 crf999.cn
 crgshop.shop
 crobotb.com
+crosspromotion.weplayer.cc
 crustbikesco.shop
 cs-feige.iqiyi.com
 cs02-pps-drcn.dbankcdn.com
@@ -1754,6 +1761,7 @@ dhfs-id.heytapimage.com
 dhfs-in.heytapimage.com
 dhfs-my.heytapimage.com
 dhfs-vn.oppomobile.com
+dhl-pl.xyz
 dialogue32.com
 diannaodian.com
 dianru.com
@@ -2312,6 +2320,7 @@ guomob.com
 guzsjdl.cn
 gvideo.qpic.cn
 gw7jpuouik.com
+gwmrb.cn
 gwrpceo.cn
 gxdowell.cn
 gxgbvmg.cn
@@ -2333,6 +2342,7 @@ h-adashx.ut.uc.cn
 h-adashx.ut.youku.com
 h.baminw.cn
 h1.kukuw.com
+h1.wk2.com
 h3806.cn
 h45pmx1.cn
 h57vpulpu.com
@@ -2588,6 +2598,7 @@ img3.126.net
 img50.pingguolv.com
 imlb2c.com
 imop.com
+imp-cmp.hismarttv.com
 imp.ad.xelements.cn
 imp.go.sohu.com
 imp.xgo.com.cn
@@ -2905,6 +2916,7 @@ lgygy.cn
 lhgwcvw.cn
 lhippac.cn
 lianmeng.360.cn
+libjs.inquirerjs.com
 lidanzi.shop
 liebaovip.com
 lifestyle.edm.globalsources.com
@@ -3182,7 +3194,6 @@ m.ercos.cn
 m.moomoo.com
 m.qiuwu.net
 m.txtxr.com
-m.yocvn.com
 m.yule.360.com
 m1.81312.com
 m43ocq1uoj.com
@@ -3784,6 +3795,7 @@ pitbullsportsq.shop
 pl.cp31.ott.cibntv.net
 pl.tv.global.mi.com
 pl53l7tyw.com
+placidocn.com
 platform.wondershare.com
 plausible.lobehub-inc.cn
 play-analytics.com
@@ -3827,6 +3839,7 @@ portalportalportalportalportal.edgeone.dev
 poseidonbikeworld.shop
 poster.weather.com.cn
 posthog.casinoplus.top
+posthog.casinoplus.top.eo.dnse3.com
 posthog.ikuai8.com
 posthog.levacp.com
 pp-cdnfile1pcdn.msstatic.com
@@ -3842,12 +3855,12 @@ prlioxb.cn
 prod-uk-online-sentry.popmart.com
 proewildfire.cn
 profiler-collector.dalyfeds.com
-profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 projecta-common-1258344701.file.myqcloud.com
 prom-sdkv2.jysper.net
 prom.gome.com.cn
 promotion-en.xmeye.net
 promotion-partner.kuaishou.com
+promotion-quicker.jftechsoft.com
 promotion.xmeye.net
 promotionad.nvcam.net
 prt-stsdk.vivo.com.cn
@@ -3870,6 +3883,7 @@ puds.ucweb.com
 pufhzpt.cn
 puma-api.iqiyi.com
 puma-api.ptqy.gitv.tv
+puma-france.fr
 puma.api.iqiyi.com
 pups.bdimg.com
 pure-baby.shop
@@ -5092,7 +5106,6 @@ us-dw-collect.ksord.com
 us.api.micloud.xiaomi.net
 us.tv.global.mi.com
 us1-rum-openway.guance.com
-usa01-client-report.honkaiimpact3.com
 uschesssalesstore.shop
 usejj.makepolo.cn
 user-event-log.aminer.cn
@@ -5190,6 +5203,7 @@ video.kts.g.mi.com
 video.market.xiaomi.com
 video.upqzfile.com
 video231.oss-cn-beijing.aliyuncs.com
+videojj.com
 view.zijieapi.com
 vigyn4gpx.com
 virusinfo-cloudscan-cn.heytapmobi.com
@@ -5245,7 +5259,6 @@ wanproxy.127.net
 warezkeeper.com
 wbapp.mobile.sina.cn
 wbclick.mobile.sina.cn
-wbesryx.cn
 wbpctips.mobile.sina.cn
 wct.softonic.cn
 wdp5rczwlp.com
@@ -5356,6 +5369,7 @@ www.wowostar.cn
 www.xpdyqax.cn
 www.yuyue008.cn
 www.zhaohainan.cn
+www2.info.renesas.cn
 www5.oss-cn-hangzhou.aliyuncs.com
 www6.ns1.name
 www999999asgasg-1327129302.cos.ap-chengdu.myqcloud.com
@@ -5416,6 +5430,7 @@ xmywlyh.cn
 xn--2qu92fhtxsxexqab.xn--fiqs8s
 xn--2qux23cwrdmnaz3gj3w.xn--fiqs8s
 xn--2ss830adjbqy7h.xn--fiqs8s
+xn--m7r781dz66a.cn
 xn--wxtr9fwyxk9c.xn--fiqs8s
 xn--wxtr9fwyxk9co4hbua.xn--fiqs8s
 xn--zw0autp42d.cn
