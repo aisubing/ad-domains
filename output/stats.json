@@ -1,12 +1,12 @@
 {
   "source_url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt",
-  "source_version": "20261201050103-a26d7f4",
-  "source_last_modified": "2026/12/01 05:01:03",
-  "generated_at": "2026-12-01T08:20:11Z",
+  "source_version": "20261202214231-5cd8b33",
+  "source_last_modified": "2026/12/02 21:42:31",
+  "generated_at": "2026-12-02T14:54:35Z",
   "counts": {
-    "source_lines": 5856,
+    "source_lines": 5888,
     "skipped_lines": 0,
-    "blocked": 5831,
+    "blocked": 5863,
     "whitelist": 23,
     "whitelist_from_source": 15,
     "whitelist_from_local": 8,
@@ -14,8 +14,8 @@
     "removed_exact": 7,
     "removed_subdomain": 17,
     "removed_parent": 2,
-    "final_domains": 5805,
-    "lite_domains": 5546,
+    "final_domains": 5837,
+    "lite_domains": 5578,
     "removed_related": 285
   },
   "removed": {
@@ -36,13 +36,13 @@
       "clientlogsf.music.163.com",
       "count.mail.163.com",
       "countly.mail.163.com",
+      "fcount-api.webapp.163.com",
       "fp-upload.dun.163.com",
       "httpdns.music.163.com",
       "ipv4.music.163.com",
       "ir-sdk.dun.163.com",
       "ir-sdk.dun.163yun.com",
       "netapm.music.163.com",
-      "online-logger.webapp.163.com",
       "r.mail.163.com",
       "sentry.music.163.com",
       "ye.dun.163yun.com"
