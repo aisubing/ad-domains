@@ -1,4 +1,4 @@
-# Updated: 2026-12-03 19:20 UTC | Domains: 5584 | Source version: 20261204015803-cd70f3e
+# Updated: 2026-12-05 00:39 UTC | Domains: 5605 | Source version: 20261205070359-34ccac8
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 027dir.com
@@ -240,6 +240,7 @@ aa.analog.com
 aaoffice.cn
 aapz.com
 aass1122.tos-cn-beijing.volces.com
+aaxdetect.com
 ab3de9.gamersky.com
 ab7898962261.net
 ab8965471225.net
@@ -407,6 +408,7 @@ ad.xuanheng03.cn
 ad.xunkids.com
 ad.yicai.com
 ad.youku.com
+ad.zamae.cn
 ad.zhuanzhuan.com
 ad.zijieapi.com
 ad.zui.com
@@ -431,6 +433,7 @@ adbd.liuxue86.com
 adbehavior.wsa.ximalaya.com
 adbehavior.ximalaya.com
 adblock.sina.cn
+adbxb.com
 adcdn.tencentmusic.com
 adcdn6.tencentmusic.com
 adclick.tencentmusic.com
@@ -515,7 +518,6 @@ ads-img-qc.xhscdn.com
 ads-impression.papegames.com
 ads-leona-s1.xhscdn.com
 ads-marketing-vivofs.vivo.com.cn
-ads-marketing-vivofs.vivo.com.cn.ctdns.cn
 ads-monitoring.papegames.com
 ads-monitoring.shziyi.com
 ads-shopping.shouqianba.com
@@ -561,6 +563,7 @@ ads.music.126.net
 ads.mykudou.com
 ads.nubia.com
 ads.people.com.cn
+ads.rctiplus.com
 ads.service.kugou.com
 ads.sina.com
 ads.skktec.com
@@ -640,7 +643,6 @@ adsimg.s3.cn-northwest-1.amazonaws.com.cn
 adslvfile.qq.com
 adslvseed.qq.com
 adsmart.konka.com
-adsmartget.datads.cn
 adsmind.apdcdn.tc.qq.com
 adsmind.gdtimg.com.tcdn.qq.com
 adsmind.ugdtimg.com.tcdn.qq.com
@@ -1142,6 +1144,7 @@ asimgs.pplive.cn
 aspwg.cn
 assp.sohu.com
 astat-bugly-tgw4l.mig.tencent-cloud.net
+aswlx.cn
 asyn.cn
 at-af.outfit7.com
 at.tv.global.mi.com
@@ -1149,6 +1152,7 @@ at3.doubanio.com
 atanx.alicdn.com
 atanx2.alicdn.com
 atb-stats-api.imolive.tv
+atessera.buzz
 atiws.aipai.com
 ato.tooopen.com
 atpanel.com
@@ -1183,6 +1187,7 @@ ax.ifeng.com
 axbdlox.cn
 ay.eastmoney.com
 az.appstore.vivo.com.cn
+azdxypf.cn
 azu0jytzgm.com
 b.kouke5.com
 b.smartvideo.youku.com
@@ -1273,6 +1278,7 @@ bi-tracker-global.rivergame.net
 bi.manhuaren.com
 bi.yeshen.com
 bianxian.com
+bid.buluken.com
 bid.shanghailingye.cn
 bidder.dsp.outfit7.com
 bidder.mdspinc.com
@@ -1313,6 +1319,7 @@ boost-cmp.hismarttv.com
 bootcdn.cn
 bootcss.com
 bowo666.com
+box.pandora.xiaomi.com
 br-p.vivoglobal.com
 br.tv.global.mi.com
 brandadsstatic.vivo.com.cn
@@ -1434,7 +1441,6 @@ channel-analysis-js.gmw.cn
 chaoku.oss-cn-chengdu.aliyuncs.com
 chat.quickcep.com
 chat1.jd.com
-che.com
 cherry.le.com
 child.sec.miui.com
 chiq-cloud.com
@@ -1656,6 +1662,7 @@ daccp.cn
 dadde.cn
 dads.wedobest.com.cn
 dadzz.cn
+daguogroup.com
 dagwi.cn
 daima.ijq.tv
 daima.yggk.net
@@ -2034,7 +2041,6 @@ fanxing.kugou.com
 fanyi-youdao.com.cn
 fanyi100.com.cn
 fanyiegg.youdao.com
-fanzhuang.net.cn
 fashion.edm.globalsources.com
 fashion.tradeshow.globalsources.com
 fastapi.net
@@ -2108,6 +2114,7 @@ fqxkj.cn
 fr.tv.global.mi.com
 free-cdn.oss-cn-shanghai.aliyuncs.com
 freeotp.cn.pages.dnsoe4.com
+fresh-kind.com
 frontier100-toutiao-lf.fqnovel.com
 frp8r3le9c.com
 fs-uc-nearme-com-cn.oss-cn-hangzhou.aliyuncs.com
@@ -2343,6 +2350,7 @@ hapying.com
 hashnest.com
 havaianasfr.fr
 hb-af-us-central1.outfit7.com
+hbv.tobeacon.cn
 hbxhnqj.cn
 hbzhenquan.cn
 hc-ssp.sm.cn
@@ -2757,6 +2765,7 @@ js.shunqi.com
 js.yjbys.com
 js.zol.com.cn
 jsb.qianzhan.com
+jsb.snssdk.com
 jscode.acg68.com
 jsebmcv.cn
 jshbbs.cn
@@ -3007,7 +3016,6 @@ log.cmbchina.com
 log.cs.pp.cn
 log.dc.cn.happyelements.com
 log.doubao.com
-log.eu.xiaoyi.com
 log.flight.qunar.com
 log.game.qcplay.com
 log.geetest.com
@@ -3186,7 +3194,6 @@ m1.81312.com
 m43ocq1uoj.com
 m5.66077.cn
 ma-adx.ctrip.com
-macduggalstore.com
 madhouse.cn
 mads.meituan.com
 magicwindow.cn
@@ -3329,6 +3336,7 @@ mini.eastday.com
 mini.hao123.com
 mini2015.qq.com
 miniapp.bilibili.com
+miniapp.qiluyidian.mobi
 minigame5-normal-hl.zijieapi.com
 minigame5-normal-lq.zijieapi.com
 minisite.letv.com
@@ -3450,6 +3458,7 @@ msz3.destinia.cn
 mto.multiopen.cn
 mtrace.qq.com
 mtrace.wetvinfo.com
+mtrace.ysp.cctv.cn
 muidar.com
 multi-az-ulog.gifshow.com
 multi-az-ulog.ksapisrv.com
@@ -3462,6 +3471,7 @@ mvconf.f.360.cn
 mvconf.lato.cloud.360safe.com
 mvconf.uk.cloud.360safe.com
 mx-album-api.vivoglobal.com
+mx-cota.vivoglobal.com
 mx-domaincfg.vivoglobal.com
 mx-err-up.vivoglobal.com
 mx-onrt-stsdk.vivoglobal.com
@@ -3616,9 +3626,6 @@ om.hotels.cn
 omes-sec.heytapmobi.com
 omgid.qq.com
 omgmta1.qq.com
-omgup.didiglobal.com
-omgup.xiaojukeji.com
-omgup1.xiaojukeji.com
 omni.australia.cn
 oneapm.com
 onelnk.com
@@ -3646,7 +3653,6 @@ openmonitor.alipay-eco.com
 openmonitor.alipay.com
 opensdk.wlanbanlv.com
 opsen.dolphin-browser.com
-opt.doubao.com
 optimix.asia
 optimus-ads-ykx.amap.com
 optimus-ads.amap.com
@@ -3658,7 +3664,6 @@ orbit.jd.com
 ort-stsdk.vivo.com.cn
 os-mon.zijieapi.com
 oshoplive.com
-oss.weread.qq.com
 ota.ptqy.gitv.tv
 oth.str.mdt.qq.com
 other.upqzfile.com
@@ -3783,6 +3788,7 @@ pingjs.qq.com
 pingma.qq.com
 pingmid.qq.com
 pingtas.qq.com
+pl.cp31.ott.cibntv.net
 pl.tv.global.mi.com
 pl53l7tyw.com
 placidocn.com
@@ -3845,6 +3851,7 @@ prlioxb.cn
 prod-uk-online-sentry.popmart.com
 proewildfire.cn
 profiler-collector.dalyfeds.com
+profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 projecta-common-1258344701.file.myqcloud.com
 prom-sdkv2.jysper.net
 prom.gome.com.cn
@@ -3874,7 +3881,6 @@ puds.ucweb.com
 pufhzpt.cn
 puma-api.iqiyi.com
 puma-api.ptqy.gitv.tv
-puma-france.fr
 puma.api.iqiyi.com
 pups.bdimg.com
 purpose36.com
@@ -3988,6 +3994,7 @@ rcgi.video.qq.com
 rcqmvmq.cn
 rd.autohome.com.cn
 rdbd.xsread.com
+rdbousn.cn
 rdghjhktgn-dprbztzfr2ic.edgeone.dev
 rdstat.tanx.com
 rdx.autohome.com.cn
@@ -4727,6 +4734,7 @@ thinkingdata.cn
 tianjimedia.com
 tianmidian.com
 tianmu.mobi
+tianshu.gtimg.cn
 tiantiansoft.com
 tiexing.com
 time.video.ptqy.gitv.tv
@@ -4745,6 +4753,9 @@ tjinit-event.babybus.com
 tjinit-global-register.babybus.com
 tjnwfjy.cn
 tjs.sjs.sinajs.cn
+tjsptech.com
+tk-1464303226.cos.ap-guangzhou.myqcloud.com
+tk.d.mi.com
 tls.dxsvr.com
 tlsgq.cn
 tmea116.oss-cn-beijing.aliyuncs.com
@@ -4790,6 +4801,7 @@ toolsonline-eu.shop
 toponad.com
 topsem.com
 torqueebikes.shop
+touch-moblie.com
 touclick.com
 toushibao.com
 toutiao-frontier.snssdk.com
@@ -4908,15 +4920,21 @@ trk.compair.com.cn
 trk.elmorietschle.cn
 trk.futureelectronics.cn
 trk.gardnerdenver.com.cn
+trk.ingersollrandproducts.cn
 trk.irco.com.cn
 trk.miltonroy.com.cn
 trk.thomas-pump.cn
+truly0-nisi31.cfd
 truly1-sit6.cfd
+truly3-dolores2.cfd
 truly4-perferendis49.cfd
+truly4-sit45.cfd
 truly4-totam99.cfd
 truly6-sed84.cfd
 truly7-rerum96.cfd
+truly8-alias34.cfd
 truly8-explicabo4.cfd
+truly9-blanditiis50.cfd
 trumerholz-store.shop
 trustutn.org
 ts166.net
@@ -5163,6 +5181,7 @@ vhgu5ivtew.com
 vhs.wwstat.com
 vhs.wwstat.com.eo.dnse0.com
 vhwrju18p.com
+vid12060hl.com
 video-ad.sm.cn
 video-dsp.pddpic.com
 video.dispatch.tc.qq.com
@@ -5237,6 +5256,7 @@ web-sentry.kurogame.com
 web-sentry.kurogame.net
 web-trace.ksapisrv.com
 web.900.la
+web.m182.vhostgo.com
 web.novogene.com
 web.vip.miui.com
 webanalytics.logitech.com.cn
@@ -5460,6 +5480,7 @@ yk-ssp-ad.cp31.ott.cibntv.net
 ykad-data.cp31.ott.cibntv.net
 ykad-data.youku.com
 ykad-gateway.youku.com
+yklfg.cn
 ykotyeo.cn
 ykrec.youku.com
 ykrectab.youku.com
