@@ -1,12 +1,12 @@
 {
   "source_url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt",
-  "source_version": "20261212092403-d4c5291",
-  "source_last_modified": "2026/12/12 09:24:03",
-  "generated_at": "2026-12-12T09:10:45Z",
+  "source_version": "20261213075325-83af862",
+  "source_last_modified": "2026/12/13 07:53:25",
+  "generated_at": "2026-12-13T07:19:51Z",
   "counts": {
-    "source_lines": 6205,
+    "source_lines": 6202,
     "skipped_lines": 0,
-    "blocked": 6180,
+    "blocked": 6177,
     "whitelist": 23,
     "whitelist_from_source": 15,
     "whitelist_from_local": 8,
@@ -14,9 +14,9 @@
     "removed_exact": 7,
     "removed_subdomain": 17,
     "removed_parent": 2,
-    "final_domains": 6154,
-    "lite_domains": 5896,
-    "removed_related": 284
+    "final_domains": 6151,
+    "lite_domains": 5894,
+    "removed_related": 283
   },
   "removed": {
     "exact": [
