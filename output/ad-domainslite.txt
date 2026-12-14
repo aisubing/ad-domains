@@ -1,4 +1,4 @@
-# Updated: 2026-12-13 07:19 UTC | Domains: 5894 | Source version: 20261213075325-83af862
+# Updated: 2026-12-14 07:23 UTC | Domains: 5902 | Source version: 20261214141313-9c565ff
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -443,7 +443,6 @@ ad.us.sinaimg.cn
 ad.v3mh.com
 ad.v6.kuaishou.com
 ad.weibo.com
-ad.weplayer.cc
 ad.winrar.com.cn
 ad.xhey.top
 ad.ximalaya.com
@@ -578,6 +577,7 @@ ads-v1.xhscdn.com
 ads-video-al.xhscdn.com
 ads-video-al.xhscdn.com.w.cdngslb.com
 ads-video-qc.xhscdn.com
+ads-vp5-xhscdn.tliveapp.com
 ads-vp5.xhscdn.com
 ads.17track.net
 ads.95516.com
@@ -651,7 +651,6 @@ ads5-normal-zjg.zijieapi.com
 ads5-normal.zijieapi.com
 ads5-normal.zijieapi.com.c.dsa.cdnbuild.net
 adsage.cn
-adsaide.cn
 adsame.com
 adsapi.manhuaren.com
 adsapi.togothermany.cn
@@ -677,7 +676,6 @@ adsfile.bssdlbig.kugou.com
 adsfile.qq.com
 adsfilebssdlbig.ali.kugou.com
 adsfileretry.service.kugou.com
-adsfs-in.oppomobile.com
 adsfs-sdkconfig.heytapimage.com
 adsfs.heytapimage.com
 adsfs.oppomobile.com
@@ -688,7 +686,6 @@ adshmmsg.qq.com
 adshow.58.com
 adshow.it168.com
 adshownew.it168.com
-adsimg.s3.cn-northwest-1.amazonaws.com.cn
 adslvfile.qq.com
 adslvseed.qq.com
 adsmart.konka.com
@@ -702,7 +699,6 @@ adsoss.uqualities.com
 adsp.xunlei.com
 adsqqclick.qq.com
 adsrich.qq.com
-adsrv.kurogames.com
 adstat.izuiyou.com
 adstatic.zhihu.com
 adstatistics.av380.net
@@ -721,7 +717,6 @@ adtrack.quark.cn
 adtrack.uc.cn
 adtrack.ucweb.com
 adtrack.xiaojukeji.com
-adtracking.zulong.com
 adtx2.cn
 adups.cn
 adups.com
@@ -735,7 +730,6 @@ adv.sec.intl.miui.com
 adv.sec.miui.com
 adver.pengyou.com
 advert-prod.hyrz.qq.com
-advert-server.elecfans.com
 advert.58.com
 advert.api.thejoyrun.com
 advertise.baicizhan.com
@@ -752,21 +746,15 @@ adwbs.ximalaya.com
 adwetec.com
 adwo.com
 adx-api.jinmo.tech
-adx-core.youku.com
 adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn
 adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn
-adx-dra-op-dbankcloud-com-dra.region.dbankedge.cn
-adx-dra-op-hicloud-com-dra.appacc.dbankedge.cn
-adx-dra-op-hicloud-com-dra.region.dbankedge.cn
 adx-dra.op.dbankcloud.com
 adx-dra.op.hicloud.com
 adx-drcn.op.dbankcloud.cn
-adx-dre-op-hicloud-com-dre.appacc.dbankedge.net
 adx-dre.op.dbankcloud.com
 adx-dre.op.hicloud.com
 adx-drru.op.dbankcloud.com
 adx-drru.op.dbankcloud.ru
-adx-drru.op.hicloud.com
 adx-f.ads.heytapmobi.com
 adx-id.ads.heytapmobi.com
 adx-in.ads.heytapmobi.com
@@ -775,23 +763,19 @@ adx-sg.ads.heytapmobi.com
 adx.36kr.com
 adx.ads.heytapmobi.com
 adx.apicgate.com
-adx.halomobi.com
 adx.hupu.com
 adx.mala.cn
 adx.maplehaze.cn
 adx.op.cp18.ott.cibntv.net
 adx.sogaha.cn
 adx.xiaodutv.com
-adx.ys7.com
 adxlog-adnet.vivo.com.cn
 adxlog.vivo.com.cn
 adxmi.com
-adxstatic.vivo.com.cn
 adxvip.com
 adyun.com
 adzp.cn
 ae.bdstatic.com
-aedns.weixin.qq.com
 aegis.qq.com
 aegt.com.cn
 aem.dentsuchina.cn
@@ -802,7 +786,6 @@ afp.alicdn.com
 afpmm.alicdn.com
 africa.edm.globalsources.com
 agd.p.360.cn
-agd2.p.360.cn
 agt.p.360.cn
 ahm.jiankang123.net
 ahov1.top
@@ -824,8 +807,6 @@ ajiang.net
 ajtdumo.cn
 ak.dxsvr.com
 akamai-apigateway-gio-analytics.tesla.cn
-akamai-apigateway-gio-analytics.tesla.cn.eo.dnse4.com
-akamai-apigateway-sentry.tesla.cn
 aki-gb-sdklog.kurogames.net
 ako.cc
 akrwi.cn
@@ -904,6 +885,7 @@ analytics.meituan.net
 analytics.metro.cn
 analytics.mpay.netease.com
 analytics.myshoptago.com
+analytics.nike.com.cn
 analytics.notegen.top
 analytics.oceanengine.com
 analytics.oceanengine.com.bytedns1.com
@@ -1360,7 +1342,6 @@ bill.agent.56.com
 biqubao.com
 bisimai.com
 bitbrowse.oss-cn-hongkong.aliyuncs.com
-biti-codes.io
 biz.gexing.com
 biz5.sandai.net
 bj.ad.track.66mobi.com
@@ -1422,8 +1403,6 @@ bugly.chujingapp.com
 bugly.djigate.com
 bugly.qcloud.com
 bugly.qq.com
-bugly.weplayer.cc
-build-flex-ttg-dpgzqjmv7a1i.edgeone.dev
 bun1.dayi.org.cn
 burnercombustion.org.cn
 busuanzi.ibruce.info
@@ -1598,10 +1577,8 @@ cn4-rum-openway.guance.com
 cnaa123.com
 cname-asia-comonrt-stsdk.vivoglobal.com
 cname-asia-st-exappupgrade.vivoglobal.com
-cname-de-stsdk.vivoglobal.com
 cname-in-apport-stsdk.vivoglobal.com
 cname-in-bom01-nginxpool03.vivoglobal.com
-cname-in-ctdbonrt-stsdk.vivoglobal.com
 cname-sin01-stsdk09.vivoglobal.com
 cnhdin.cn
 cnhualing.com
@@ -1720,7 +1697,6 @@ cre.dp.sina.cn
 crf999.cn
 crobotb.com
 crossoverchina.com
-crosspromotion.weplayer.cc
 cs-feige.iqiyi.com
 cs02-pps-drcn.dbankcdn.com
 csaimall.com
@@ -1943,9 +1919,7 @@ domain.aishengji.com
 domob.cn
 dopa.com
 dorangesource.alicdn.com
-dotcounter.douyucdn.cn
 dotcounter.douyutv.com
-dotserver.douyucdn.cn
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.ctfile.com
@@ -2043,7 +2017,6 @@ easou.com
 easyliao.com
 easyrecoverychina.com
 easytomessage.com
-eazypark.asia
 ebjvu.cn
 eblnzoq.cn
 ebook.meizu.com
@@ -2203,6 +2176,7 @@ fastapi.net
 fc-feed.cdn.bcebos.com
 fc.3dmgame.com
 fdfda.zhuzhai.com
+fdhvczd.cn
 fds.api.moji.com
 fe-go.letv.com
 fedexexpressworldwide-dppndrdvej54.edgeone.dev
@@ -2548,6 +2522,10 @@ hi.xiunm.cn
 hiido.com
 hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn
 hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn
+hisearch-dra.dt.dbankcloud.com
+hisearch-drcn.dt.dbankcloud.com
+hisearch-dre.dt.dbankcloud.com
+hisearch-drru.dt.dbankcloud.com
 histar.com
 hivecn.cn
 hj217.com
@@ -2576,6 +2554,7 @@ homlasalepl.shop
 honorsearch-dra.hiboard.hihonorcloud.com
 honorsearch-drcn.hiboard.hihonorcloud.com
 honorsearch-dre.hiboard.hihonorcloud.com
+hopemobi.net
 hot.m.shouji.360tpcdn.com
 hotchat-im.iqiyi.com
 houyi.kkmh.com
@@ -2587,6 +2566,7 @@ hpplay.com.cn
 hq-tracking.qq.com
 hqcqz2.cn
 hr.tv.global.mi.com
+hreport.meituan.com
 hsehk.cn
 hsrgnac.cn
 hsych.com
@@ -2698,6 +2678,7 @@ ibozys.cn
 ibwm5lynb6.com
 ic.ksosoft.com
 ic.snssdk.com
+ic.wps.cn
 ichc1.xinglinpukang.com
 icons.mydrivers.com
 iconworkshop.cn
@@ -2718,6 +2699,7 @@ idmchina.net
 idubwz.cn
 idx.m.hub.sandai.net
 iemiq.com
+ietheivaicai.com
 ifacelog.iqiyi.com
 ifawj9hvvl.com
 iflyad.bj.openstorage.cn
@@ -3069,9 +3051,7 @@ kvxc7buwv3.com
 kwflvcdn.000dn.com
 kwmsg.kuwo.cn
 kwpush.kuwo.cn
-kxlogo.knet.cn
 ky595images.com
-kz-cname-sin01-bigdata.vivoglobal.com
 kz-cota.vivoglobal.com
 kz-err-up.vivoglobal.com
 kz-onrt-stsdk.vivoglobal.com
@@ -3166,6 +3146,7 @@ livetech.shopee.vn.txlivecdn.com
 livewebbs2pcdn.msstatic.com
 liyelaowu.cn
 ljsyxx.cn
+lkme.cc
 lls11100ko.com
 lm.ijq.tv
 lm.tv.sohu.com
@@ -3217,6 +3198,7 @@ log-upload-os.hoyoverse.com
 log-upload-os.mihoyo.com
 log-upload-v6.mihoyo.com
 log-upload.mihoyo.com
+log-vip-ssl.xunlei.com
 log-yex.youdao.com
 log.51changdu.com
 log.9wuli.com
@@ -3230,10 +3212,13 @@ log.appstore3.huan.tv
 log.avlyun.com
 log.banjixiaoguanjia.com
 log.bitauto.com
+log.cece.com
 log.china.cn
 log.cmbchina.com
 log.cs.pp.cn
 log.dc.cn.happyelements.com
+log.doubao.com
+log.elementagames.com
 log.eu.xiaoyi.com
 log.flight.qunar.com
 log.game.qcplay.com
@@ -3256,7 +3241,9 @@ log.qiniuapi.com
 log.qookkagames.com
 log.quwentxw.com
 log.qvb.qcloud.com
+log.s.sm.cn
 log.sina.cn
+log.skyroam.com.cn
 log.snssdk.com
 log.tbs.qq.com
 log.tec73.com
@@ -3274,6 +3261,7 @@ log.webnovel.com
 log.wechatpay.cn
 log.weixin.qq.com
 log.wifi.com
+log.wiodo.tech
 log.wqxsw.com
 log.wtlogin.qq.com
 log.xiaoyi.com
@@ -3300,6 +3288,7 @@ log2.cmpassport.com
 log2.sina.cn
 log2.wanmei.com
 log2.zuimeitianqi.com
+log3-applog-hl.fqnovel.com
 log3-applog-lf.fqnovel.com
 log3-applog.fqnovel.com
 log3-misc-lf.amemv.com
@@ -3309,8 +3298,10 @@ log3-normal-lf.toutiaoapi.com
 log3-normal-lq.toutiaoapi.com
 log3.qishui.com
 log31-normal-no1a.tiktokv.eu
+log5-applog-hl.fqnovel.com
 log5-applog-hl.zijieapi.com
 log5-applog-lf.zijieapi.com
+log5-applog.fqnovel.com
 log5-misc-hl.amemv.com
 log5-misc-lf.amemv.com
 log5-misc-lq.amemv.com
@@ -3348,9 +3339,12 @@ logreport-global-dual.coolzcloud.com
 logs-bigdata.yeehaw.com.cn
 logs.51cto.com
 logs.amap.com
+logs.av380.net
 logs.chelaile.net.cn
 logs.game.qq.com
 logs.gshopper.com
+logs.luojilab.com
+logs.yiworld.com
 logsdk.klingai.com
 logsdk.qq.com
 logserversavedata-de.oss-eu-central-1.aliyuncs.com
@@ -3372,6 +3366,7 @@ logstat.t.sfht.com
 logtake.weidian.com
 logtj.kugou.com
 logupdate.avlyun.sec.miui.com
+logv2.ireader.com
 logwebs.kugou.com
 lomark.cn
 looyu.com
@@ -3426,7 +3421,6 @@ makeding.com
 mam.netease.com
 manage.wdfans.cn
 manage88.com
-managpoztaopl.edgeone.dev
 mangguo.info
 mangomob.net
 manyou.com
@@ -3886,6 +3880,7 @@ openlog.tapapis.com
 openmonitor.alipay-eco.com
 openmonitor.alipay.com
 opensdk.wlanbanlv.com
+opentelemetry.izzi1m3i.bybanking.com
 opsen.dolphin-browser.com
 opt.doubao.com
 optimix.asia
@@ -4319,7 +4314,6 @@ roi.soulapp.cn
 roibest-report-sdk.qiliangjia.com
 rovz7ekw3r.com
 rpahyhn.cn
-rrituals.shop
 rs.sinajs.cn
 rs1.qq.com
 rs2.qq.com
@@ -4327,7 +4321,6 @@ rsturo.bond
 rsvqlz.cn
 rtb-uswest-ak.solomath.com
 rtb.adxsenmeng.com
-rtbapi.douyucdn.cn
 rtbasia.com
 rtbwave.com
 rtlog3-applog-hl.amemv.com
@@ -4436,6 +4429,7 @@ scollect.17173.com
 script-bd.baixing.net
 sd17glass3es1s0pan.oss-us-west-1.aliyuncs.com
 sd6hon.cn
+sdac.lenovomm.com
 sdata.chatglm.cn
 sdd.hi1718.com
 sdfp.snssdk.com
@@ -4485,6 +4479,7 @@ search3-search.ixigua.com
 search5-search-hl.ixigua.com
 search5-search.ixigua.com
 sec-cdn.static.xiaomi.net
+sec.video.qq.com
 securemetrics-cn.v.aaplimg.com
 securemetrics.apple.com.cn
 security.browser.miui.com
@@ -4517,6 +4512,7 @@ sentry-lb.mbgcdn.lenovo.com.cn
 sentry-monitor-new.zdmimg.com
 sentry-next.yuanfudao.com
 sentry-oversea.sunborngame.com
+sentry-prod.yaduo.com
 sentry-qa.sunborngame.com
 sentry-sg.insta360.com
 sentry-us.didiglobal.com
@@ -4552,10 +4548,12 @@ sentry.shoplazza.com
 sentry.tapsvc.com
 sentry.todesk.com
 sentry.waterdropfilter.com
+sentry.wenxiaobai.com
 sentry.willand.com
 sentry.wps.com
 sentry.xiaoyuzhoufm.com
 sentry.xunlei.com
+sentry.zhaopin.com
 sentry.zhuanzhuan.com
 sentry2.lx.netease.com
 serconsole.vicp.cc
@@ -4610,7 +4608,6 @@ silkroad.csdn.net
 simba.6.cn
 simicloud.com
 sinawap.com
-sincerehomegoods.shop
 siqc.cn
 sirsplajp.com
 site-p2p-ads.tngdigital.com.my
@@ -4802,6 +4799,7 @@ statichf.shihuocdn.cn
 statics.woozooo.com
 statis1.mama.cn
 statistic-overseas.yunxinfw.com
+statistic.cj.sina.cn
 statistic.csdn.net
 statistic.live.126.net
 statistic.openlabelplus.com
@@ -4940,7 +4938,6 @@ target.ads.jihuoniao.com
 target.akamai.com
 target.element14.cn
 target.nxp.com.cn
-target.pwccn.com
 tbm.snssdk.com
 tbsone.imtt.qq.com
 tc.qzwxrtyk.com
@@ -5176,7 +5173,6 @@ trk.miltonroy.com.cn
 trk.thomas-pump.cn
 truly0-nisi31.cfd
 truly1-aut11.cfd
-truly1-sit6.cfd
 truly2-est68.cfd
 truly3-dolores2.cfd
 truly3-tempore86.cfd
@@ -5188,7 +5184,6 @@ truly5-voluptates46.cfd
 truly6-sed84.cfd
 truly7-rerum96.cfd
 truly8-alias34.cfd
-truly8-explicabo4.cfd
 truly9-blanditiis50.cfd
 truly9-est42.cfd
 truly9-id80.cfd
@@ -5283,7 +5278,6 @@ ulogvg.gifshow.com
 ultrapay.net
 umami.huexef.cn
 umami.ihuyi.com
-umami.ikxin.com.a1.initdd.com
 umami.kiz.ac.cn
 umami.mao.fan
 umc.danuoyi.alicdn.com
@@ -5522,6 +5516,7 @@ web.vip.miui.com
 web.w300.vhostgo.com
 webanalytics.logitech.com.cn
 webanalytics.logitechg.com.cn
+webcert.cnmstl.net
 webcollector-rtm.agora.io
 webcollects.kugou.com
 webdissector.com
@@ -5542,6 +5537,7 @@ wenxuemi6.com
 wetelemetry.weixin.qq.com
 whfpbc.99.com.cn
 widget.weibo.com
+wifi33.com
 win.down.55kantu.com
 winads.cn
 winbaicai.com
@@ -5551,6 +5547,7 @@ windriversfiles.imeitools.com
 wiyun.com
 wj.jiancai365.cn
 wj8i1rlp2b.com
+wjxcdn.com
 wkanx.com
 wkzw.me
 wl.hd.sohu.com
@@ -5564,6 +5561,7 @@ wmeng.feihuadns.com
 wmmax.com
 wndj.net
 wnp.com
+wnsmusic.qq.com
 wol-user-analytics.infoplaza.workers.dev
 woniu.com
 woodpecker.uc.cn
@@ -5587,7 +5585,16 @@ wslog-global-dual.coolfcloud.com
 wslog-global-dual.coolhcloud.com
 wslog-global-dual.coolzcloud.com
 wtisvzk.cc
+wtssvzk.cc
+wtsvzb.click
+wtsvzc.click
+wtsvzd.click
+wtsvzg.click
+wtsvzh.click
+wtsvzj.click
 wtsvzk.click
+wtsvzl.click
+wtsvzm.click
 wtsvzn.click
 wtsvzq.click
 wtsvzt.click
@@ -5619,6 +5626,7 @@ www.q4ee.top
 www.spojrzenia.com
 www.ttyyuuoo.com
 www.v61.com
+www.wowjs.1www.cn
 www.wowostar.cn
 www.xpdyqax.cn
 www.yuyue008.cn
