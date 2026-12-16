@@ -1,4 +1,4 @@
-# Updated: 2026-12-16 08:22 UTC | Domains: 6205 | Source version: 20261216113532-5b5672c
+# Updated: 2026-12-16 23:45 UTC | Domains: 6184 | Source version: 20261217024633-25c085f
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -339,7 +339,6 @@ ad-files.4pyun.com
 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
-ad-incentive.ximalaya.com
 ad-log-upload-os.hoyoverse.com
 ad-log-upload.mihoyo.com
 ad-log.didiglobal.com
@@ -406,7 +405,6 @@ ad.iot.360.cn
 ad.itrwzs.cn
 ad.iwhop.cn
 ad.jia.360.cn
-ad.jschina.com.cn
 ad.ldplayer.net
 ad.lelongpp.com
 ad.lhyghh.cn
@@ -420,8 +418,6 @@ ad.mingruidata.com
 ad.missionhillschina.com
 ad.mobile.youku.com
 ad.moonton.cn
-ad.new.oe.hmgreat.com
-ad.nmjsjs.com
 ad.nvdvr.cn
 ad.ofweek.com
 ad.open.api.jihuoniao.com
@@ -440,17 +436,14 @@ ad.shobo.cn
 ad.shunchangzhixing.com
 ad.sina.com.cn
 ad.snappea.com
-ad.southcn.com
 ad.tencentmusic.com
 ad.thinkmedia.cn
 ad.thsi.cn
 ad.toutiao.com
 ad.us.sinaimg.cn
 ad.v3mh.com
-ad.v6.kuaishou.com
 ad.weibo.com
 ad.winrar.com.cn
-ad.xhey.top
 ad.ximalaya.com
 ad.xlgogo.com
 ad.xmydch.cn
@@ -460,7 +453,6 @@ ad.xunkids.com
 ad.yicai.com
 ad.youku.com
 ad.zamae.cn
-ad.zhuanzhuan.com
 ad.zijieapi.com
 ad.zui.com
 ad.zuimeitianqi.com
@@ -483,7 +475,6 @@ adashbc.ut.taobao.com
 adashx.m.taobao.com
 adashx.ut.alibaba.com
 adashx.ut.amap.com
-adashx.ut.ele.me
 adashx.ut.hzshudian.com
 adashx.ut.lazada.com
 adashx.ut.taobao.com
@@ -496,7 +487,6 @@ adashx4yt.m.taobao.com
 adashxgc.ut.taobao.com
 adbd.liuxue86.com
 adbehavior.wsa.ximalaya.com
-adbehavior.ximalaya.com
 adblock.sina.cn
 adbox.sina.com.cn
 adbxb.com
@@ -517,7 +507,6 @@ adgame.waimai.meituan.com
 adgeo.163.com
 adhdsb.cn
 adim.pinduoduo.com
-adimage.bwton.com
 adimg.163.com
 adimg.gslb.sinaedge.com
 adimg.liba.com
@@ -543,7 +532,6 @@ adm.cloud.cnfol.com
 adm.funshion.com
 adm.xmfish.com
 adm.zookingsoft.com
-adm2.autoimg.cn
 adm3.autoimg.cn
 admaster.com.cn
 admate.cn
@@ -569,7 +557,6 @@ ads-acc.qqbrowser.qq.com
 ads-adnet-drcn.cloud.honor.com
 ads-api-o.api.leiniao.com
 ads-api.vivo.com
-ads-dra.platform.hihonorcloud.com
 ads-drcn.platform.hihonorcloud.com
 ads-dre.platform.hihonorcloud.com
 ads-drru.platform.hihonorcloud.com
@@ -628,7 +615,6 @@ ads.huawei.com
 ads.icloseli.cn
 ads.inteyun.cn
 ads.ishansong.com
-ads.linkedin.cn
 ads.manguoguo.com
 ads.morefreegame.com
 ads.music.126.net
@@ -843,7 +829,6 @@ ai.bioon.com
 ai.m.taobao.com
 ai.taobao.com
 aicleaner.shouji.360.cn
-aihaoduo.cn
 ailvgo.com
 aiseet.aa.atianqi.com
 aisnj.cn
@@ -961,7 +946,6 @@ analytics.umetrip.com
 analytics.umetrip.com.c.vedcdnlb.com
 analytics.wangzhanmao.com
 analytics.wanmei.com
-analytics.webproxy.idc.chinamobile.com
 analytics.weilanx.com
 analytics.wondershare.cc
 analytics.woozooo.com
@@ -1755,6 +1739,7 @@ countly-rel-usa.haimacloud.com
 countly.dev.chnapss.com
 countly.growatt.com
 countly.haimawan.com
+countly.ulanzistudio.com
 countpvn.light.fang.com
 countubn.light.soufun.com
 cp.7y7.com
@@ -2190,7 +2175,6 @@ ent.mobileanjian.com
 ent1.12584.cn
 entree.igetget.com
 entry.baidu.com
-eo.dongdm.cn
 eoyqzzk.cn
 epaes.com.cn
 epoch-id.cdo.heytapmobi.com
@@ -2287,6 +2271,7 @@ experiments.apple.com
 exrwl.com
 ext.baidu.com
 extlog.snssdk.com
+eyiyoxz.xyz
 eyp7uowejx.com
 ez33.org.cn
 ez4q2.cn
@@ -2406,6 +2391,7 @@ ftwo-receiver.autohome.com.cn
 fucnm.com
 fugetech.com
 fumiad.dxys.pro
+fun88.com
 fusion.qq.com
 fw.qq.com
 fx455rrt4b.com
@@ -2707,7 +2693,6 @@ hlstlyy.com
 hly.com
 hm.baidu.com
 hm.e.shifen.com
-hmdev.obs.cn-east-2.myhuaweicloud.com
 hmjs.cnmo-img.com.cn
 hmma.baidu.com
 hnjgdl.geps.glodon.com
@@ -2790,7 +2775,6 @@ hub5pnc.sandai.net
 hub5u.sandai.net
 hubble.netease.com
 hubcloud.com.cn
-hubiazhi.com
 hubstat.sandai.net
 hugelog.fcbox.com
 hui.sohu.com
@@ -2799,7 +2783,6 @@ huichuan.sm.cn
 huishenghuiying.com.cn
 huoche.com.cn
 huodong.ios.shouji.360.cn
-huodong.m.taobao.com
 huodong.weibo.cn
 huohuo.huamuwo.com
 huoying666.com
@@ -2825,7 +2808,6 @@ hypers.com.cn
 hytzp.cn
 hzsrfv.bond
 i-fk.cn
-i-insurance.finzfin.com
 i-sg01a.ocloud.heytapmobi.com
 i.go.sohu.com
 i.pokerbros.net
@@ -2936,7 +2918,6 @@ imgsize.ph.126.net
 imgstat.baidu.com
 imindmap.cc
 imlb2c.com
-imop.com
 imp-cmp.hismarttv.com
 imp.ad.xelements.cn
 imp.go.sohu.com
@@ -2980,7 +2961,6 @@ in-vcode-or.vivoglobal.com
 in-vpushonrt-stsdk.vivoglobal.com
 in-vpushort-stsdk.vivoglobal.com
 in.tv.global.mi.com
-in.vipliangmei.com
 in1.feed.uu.cc
 inad.com
 indoeasia.edm.globalsources.com
@@ -3010,6 +2990,7 @@ instreet.cn
 integrityoutpost.shop
 intely.cn
 inter.youdao.com
+interactive.huanqiu.com
 interface.bilibili.com
 interiaplzerostore.edgeone.dev
 intl-sdklog.whyrtc.com
@@ -3163,7 +3144,6 @@ kad.gotokeep.com
 kaikai168.cn
 kaimaohong20.cn
 kajicam.com
-kandel.cn
 kanuomei.com
 kb894lngt.com
 kbae.qiqqh.cn
@@ -3330,7 +3310,6 @@ livewebbs2pcdn.msstatic.com
 liyelaowu.cn
 ljsyxx.cn
 lkme.cc
-lls11100ko.com
 lm.ijq.tv
 lm.tv.sohu.com
 lm1.tuliu.com
@@ -3956,6 +3935,7 @@ neirong.funshion.com
 nejmqianyan.cn
 net.daraz.lk
 net.daraz.pk
+netflixapp.com.cn
 netstat.yunnan.cn
 networkbench.com
 new.915yzt.cn
@@ -4318,6 +4298,7 @@ promotion-quicker.jftechsoft.com
 promotion.xmeye.net
 promotionad.nvcam.net
 protostats.bigo.sg
+proventalvorai.com
 prt-stsdk.vivo.com.cn
 prw.lenovomm.com
 ps2.gamedl.qq.com
@@ -4413,6 +4394,7 @@ qishui-vip.com.cn
 qishui.bj.cn
 qixiwangluo.com
 qiyou.com
+qkixeld.xyz
 qmas.xueqiu.com
 qmlog.baertt.com
 qn-cdnfile1pcdn.msstatic.com
@@ -5017,6 +4999,7 @@ stat.house365.com
 stat.it168.com
 stat.iteye.com
 stat.jc001.cn
+stat.joinf.com
 stat.le.com
 stat.m.360.cn
 stat.m.jd.com
@@ -5091,6 +5074,7 @@ stats.tiffany.cn
 stats.us-light-edge.com
 stats.v.duowan.com
 stats.wappkit.com
+stats.wiirhan.top
 stats.zynreel.com
 statscollector-1-asia.agora.io
 statscollector-1-europe.agora.io
@@ -5205,6 +5189,7 @@ target.nxp.com.cn
 target.pwccn.com
 tbm.snssdk.com
 tbsone.imtt.qq.com
+tc-conieer.com
 tc.qzwxrtyk.com
 tc.vbnmhjlp.com
 tc.zxcvbnml.com
@@ -5630,6 +5615,7 @@ urlqh.cn
 us-datareceiver.aki-game.net
 us-dw-collect.ksord.com
 us.api.micloud.xiaomi.net
+us.log.xcthings.com
 us.tv.global.mi.com
 us1-rum-openway.guance.com
 usa01-client-report.honkaiimpact3.com
@@ -5801,7 +5787,6 @@ web-sentry.kurogame.com
 web-sentry.kurogame.net
 web-trace.ksapisrv.com
 web.17173.com
-web.900.la
 web.m182.vhostgo.com
 web.novogene.com
 web.vip.miui.com
@@ -5827,6 +5812,7 @@ weishi.baidu.com
 wenku-cms.bj.bcebos.com
 wenxue.youzhicn.com
 wetelemetry.weixin.qq.com
+wftihvn.xyz
 whfpbc.99.com.cn
 widget.weibo.com
 wifi33.com
@@ -6019,7 +6005,6 @@ xulizui6.com
 xunyyymdfv.oss-cn-hongkong.aliyuncs.com
 xvhttu3c9.com
 xww.bucea.edu.cn
-xxguan.cn
 xy-ad.cname.xyniubi.com
 xy.com
 xycdn.com
@@ -6044,7 +6029,6 @@ ydgsvls.cn
 ydjs.zol.com.cn
 ydmob.com
 ydpushserver.youdao.com
-yemnn.cn
 yeql3hzbd.com
 yfghrey-1433552157.cos.ap-hongkong.myqcloud.com
 ygwdai.cn
@@ -6064,7 +6048,6 @@ yin1.zgpingshu.com
 yinghuadongman.hl.cn
 yingkebao.top
 yingxiao.baidu.com
-yinyuehu.cn
 yiqifa.com
 yitongwl.cn
 yiwk.com
@@ -6133,7 +6116,6 @@ z2.fakutownee.cn
 z9sab7vr0b.com
 za-p.vivoglobal.com
 za.tv.global.mi.com
-zaixianvip.cn
 zamplus.com
 zanox.com.cn
 zantainet.com
@@ -6168,7 +6150,6 @@ zhihu-web-analytics.zhihu.com
 zhihu-web-analytics.zhihu.com.eo.dnse0.com
 zhihu.xmcimg.com
 zhiziyun.com
-zhlzdhr.cn
 zhongguociwang.com
 zhongkaowu.com
 zhugeapi.com
@@ -6177,7 +6158,6 @@ zhugeio.com
 zhwnlapi.etouch.cn
 ziio.oss-ap-southeast-1.aliyuncs.com
 zio.xcar.com.cn
-zixunkefu.net
 zmdesf.cn
 zmg15qfvi.com
 zmhqhuq.cn
@@ -6200,7 +6180,6 @@ zxzs365.cn
 zyxyfy.com
 zz.bdstatic.com
 zzisnvb.cn
-zzrcz.com
 zztxr.cn
 zzz-log-upload-os.hoyoverse.com
 zzz-log-upload.mihoyo.com
