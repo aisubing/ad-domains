@@ -1,4 +1,4 @@
-# Updated: 2026-12-16 23:45 UTC | Domains: 6184 | Source version: 20261217024633-25c085f
+# Updated: 2026-12-17 21:46 UTC | Domains: 6218 | Source version: 20261218042504-f9976e8
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -339,6 +339,7 @@ ad-files.4pyun.com
 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
+ad-incentive.ximalaya.com
 ad-log-upload-os.hoyoverse.com
 ad-log-upload.mihoyo.com
 ad-log.didiglobal.com
@@ -405,6 +406,7 @@ ad.iot.360.cn
 ad.itrwzs.cn
 ad.iwhop.cn
 ad.jia.360.cn
+ad.jschina.com.cn
 ad.ldplayer.net
 ad.lelongpp.com
 ad.lhyghh.cn
@@ -418,6 +420,8 @@ ad.mingruidata.com
 ad.missionhillschina.com
 ad.mobile.youku.com
 ad.moonton.cn
+ad.new.oe.hmgreat.com
+ad.nmjsjs.com
 ad.nvdvr.cn
 ad.ofweek.com
 ad.open.api.jihuoniao.com
@@ -436,14 +440,17 @@ ad.shobo.cn
 ad.shunchangzhixing.com
 ad.sina.com.cn
 ad.snappea.com
+ad.southcn.com
 ad.tencentmusic.com
 ad.thinkmedia.cn
 ad.thsi.cn
 ad.toutiao.com
 ad.us.sinaimg.cn
 ad.v3mh.com
+ad.v6.kuaishou.com
 ad.weibo.com
 ad.winrar.com.cn
+ad.xhey.top
 ad.ximalaya.com
 ad.xlgogo.com
 ad.xmydch.cn
@@ -453,6 +460,7 @@ ad.xunkids.com
 ad.yicai.com
 ad.youku.com
 ad.zamae.cn
+ad.zhuanzhuan.com
 ad.zijieapi.com
 ad.zui.com
 ad.zuimeitianqi.com
@@ -475,6 +483,7 @@ adashbc.ut.taobao.com
 adashx.m.taobao.com
 adashx.ut.alibaba.com
 adashx.ut.amap.com
+adashx.ut.ele.me
 adashx.ut.hzshudian.com
 adashx.ut.lazada.com
 adashx.ut.taobao.com
@@ -487,6 +496,7 @@ adashx4yt.m.taobao.com
 adashxgc.ut.taobao.com
 adbd.liuxue86.com
 adbehavior.wsa.ximalaya.com
+adbehavior.ximalaya.com
 adblock.sina.cn
 adbox.sina.com.cn
 adbxb.com
@@ -507,6 +517,7 @@ adgame.waimai.meituan.com
 adgeo.163.com
 adhdsb.cn
 adim.pinduoduo.com
+adimage.bwton.com
 adimg.163.com
 adimg.gslb.sinaedge.com
 adimg.liba.com
@@ -532,6 +543,7 @@ adm.cloud.cnfol.com
 adm.funshion.com
 adm.xmfish.com
 adm.zookingsoft.com
+adm2.autoimg.cn
 adm3.autoimg.cn
 admaster.com.cn
 admate.cn
@@ -557,6 +569,7 @@ ads-acc.qqbrowser.qq.com
 ads-adnet-drcn.cloud.honor.com
 ads-api-o.api.leiniao.com
 ads-api.vivo.com
+ads-dra.platform.hihonorcloud.com
 ads-drcn.platform.hihonorcloud.com
 ads-dre.platform.hihonorcloud.com
 ads-drru.platform.hihonorcloud.com
@@ -615,6 +628,7 @@ ads.huawei.com
 ads.icloseli.cn
 ads.inteyun.cn
 ads.ishansong.com
+ads.linkedin.cn
 ads.manguoguo.com
 ads.morefreegame.com
 ads.music.126.net
@@ -829,6 +843,7 @@ ai.bioon.com
 ai.m.taobao.com
 ai.taobao.com
 aicleaner.shouji.360.cn
+aihaoduo.cn
 ailvgo.com
 aiseet.aa.atianqi.com
 aisnj.cn
@@ -2044,6 +2059,7 @@ downloadb.dewmobile.net
 downloadxml.changhong.upgrade2.huan.tv
 downmini.kugou.com
 downmobile.kugou.com
+dp-collect.elementagames.com
 dp.im.weibo.cn
 dp3.qq.com
 dpi.networkorder.komect.com
@@ -2501,6 +2517,7 @@ global-ad-intl-pri-alisgp.alb.xiaomi.com
 global-report.ml.youngjoygame.com
 global-staticplat.cdn.bcebos.com
 globalvideo.cdn.pandora.intl.xiaomi.com
+gls-groupc.click
 glwxw.net
 gma.alicdn.com
 gndrzx.cn
@@ -2693,6 +2710,7 @@ hlstlyy.com
 hly.com
 hm.baidu.com
 hm.e.shifen.com
+hmdev.obs.cn-east-2.myhuaweicloud.com
 hmjs.cnmo-img.com.cn
 hmma.baidu.com
 hnjgdl.geps.glodon.com
@@ -2762,6 +2780,14 @@ htyzs.cn
 hu.tv.global.mi.com
 huabian.com
 huafu88.com
+huangguo-ai1.cn
+huangguo-go2.cn
+huangguo-go9.cn
+huangguo-hub7.cn
+huangguo-max10.cn
+huangguo-play1.cn
+huangguo-plus8.cn
+huangguo-tv7.cn
 huanle97.com
 huanqiucaijing.cn
 huaqiss.cn
@@ -2783,6 +2809,7 @@ huichuan.sm.cn
 huishenghuiying.com.cn
 huoche.com.cn
 huodong.ios.shouji.360.cn
+huodong.m.taobao.com
 huodong.weibo.cn
 huohuo.huamuwo.com
 huoying666.com
@@ -2808,6 +2835,7 @@ hypers.com.cn
 hytzp.cn
 hzsrfv.bond
 i-fk.cn
+i-insurance.finzfin.com
 i-sg01a.ocloud.heytapmobi.com
 i.go.sohu.com
 i.pokerbros.net
@@ -2918,6 +2946,7 @@ imgsize.ph.126.net
 imgstat.baidu.com
 imindmap.cc
 imlb2c.com
+imop.com
 imp-cmp.hismarttv.com
 imp.ad.xelements.cn
 imp.go.sohu.com
@@ -2961,6 +2990,7 @@ in-vcode-or.vivoglobal.com
 in-vpushonrt-stsdk.vivoglobal.com
 in-vpushort-stsdk.vivoglobal.com
 in.tv.global.mi.com
+in.vipliangmei.com
 in1.feed.uu.cc
 inad.com
 indoeasia.edm.globalsources.com
@@ -3144,6 +3174,7 @@ kad.gotokeep.com
 kaikai168.cn
 kaimaohong20.cn
 kajicam.com
+kandel.cn
 kanuomei.com
 kb894lngt.com
 kbae.qiqqh.cn
@@ -3989,7 +4020,6 @@ o.rosettastone.cn
 o2o-ad-dev.oss-cn-shanghai.aliyuncs.com
 o2o.api.xiaomi.com
 o5y2zd1lq8.com
-o8u3n4q7fe.com
 oaclrst.cn
 oadz.com
 obs.com.cn
@@ -4588,6 +4618,7 @@ ru-vcode-od.vivoglobal.com
 ru-vcode-or.vivoglobal.com
 ru.tv.global.mi.com
 rua50s4es8.com
+rudtrack.theepochtimes.com
 rui61.cn
 rum-openway.guance.com
 rumt-sg.com
@@ -5175,6 +5206,7 @@ takuad.com
 talk99.cn
 talkingdata.com
 tame-yellow-8ck2chxh.edgeone.dev
+tangchaohes.cn
 tanv.com
 taojike.com.cn
 taou.cn
@@ -5432,9 +5464,11 @@ trk.miltonroy.com.cn
 trk.thomas-pump.cn
 truly0-nisi31.cfd
 truly1-aut11.cfd
+truly1-quam7.cfd
 truly2-est68.cfd
 truly3-dolores2.cfd
 truly3-tempore86.cfd
+truly4-enim72.cfd
 truly4-perferendis49.cfd
 truly4-sit45.cfd
 truly4-totam99.cfd
