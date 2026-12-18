@@ -1,4 +1,4 @@
-# Updated: 2026-11-28 01:05 UTC | Domains: 23 | Source version: 20261128015906-e972684
+# Updated: 2026-12-18 21:35 UTC | Domains: 22 | Source version: 20261219042547-a5af963
 163ns.com
 5471782.fls.doubleclick.net
 acs-m.daraz.pk
@@ -14,7 +14,6 @@ dun.163yun.com
 log.mmstat.com
 mail.163.com
 music.163.com
-pagead.l.doubleclick.net
 sax.sina.com.cn
 sobot.com
 trk.ecomm.lenovo.com
