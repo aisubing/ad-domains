@@ -1,11 +1,10 @@
-# Updated: 2026-12-18 21:35 UTC | Domains: 6209 | Source version: 20261219042547-a5af963
+# Updated: 2026-12-19 20:52 UTC | Domains: 6215 | Source version: 20261219215745-c3b8a09
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
 027dir.com
 036e.cn
 0471fcw.com
-0538ly.cn
 0575bbs.com
 0597kk.com
 063501.com
@@ -169,6 +168,7 @@
 68287zubo85737.com
 6ejvq6ykg2.com
 6fm4dcpj31.com
+6hejing.cn
 6iejd9pk0.com
 6iiz8ni96v.com
 6jtqdplfz7.com
@@ -287,7 +287,6 @@ ab8965471225.vip
 abbyychina.com
 abc.douguo.com
 abc.ruodian360.com
-abc.yebaike.com
 abcd.zle.com
 abds.pingpingw.com
 ablink.em.redmart.com
@@ -576,6 +575,7 @@ ads-i1.xhscdn.com
 ads-i10.xhscdn.com
 ads-i2.xhscdn.com
 ads-i2.xhscdn.com.w.cdngslb.com
+ads-i3.xhscdn.com
 ads-i4.xhscdn.com
 ads-i8.xhscdn.com
 ads-img-al.xhscdn.com
@@ -600,6 +600,7 @@ ads-video-al.xhscdn.com.w.cdngslb.com
 ads-video-qc.xhscdn.com
 ads-vp5-xhscdn.tliveapp.com
 ads-vp5.xhscdn.com
+ads.17track.net
 ads.95516.com
 ads.adagent.chacha.com
 ads.adyoung.cn
@@ -1302,6 +1303,7 @@ b1.b2b168.net
 b2-data.ads.heytapmobi.com
 b4641y3dw.com
 badjs.weixinbridge.com
+bagletantle.top
 baichuan-sdk.alicdn.com
 baichuan-sdk.taobao.com
 baichuan.baidu.com
@@ -1318,6 +1320,7 @@ banana.le.com
 banmamedia.com
 baolongwes.oss-ap-southeast-1.aliyuncs.com
 bar.baidu.com
+baracass.com
 bartender.cc
 baycode.cn
 bayescom.com
@@ -1450,6 +1453,7 @@ brc.englishtimes.cc
 brc.languageclass.cc
 brc2.aigrammar.net
 breitling.net.cn
+bridge.beteen.tech
 bro.flyme.cn
 browser.vivo.com.cn
 browsercfg-drcn.cloud.dbankcloud.cn
@@ -2388,7 +2392,6 @@ fpbbdx2.bmcx.com
 fqxkj.cn
 fr.tv.global.mi.com
 free-cdn.oss-cn-shanghai.aliyuncs.com
-freeotp.cn.pages.dnsoe4.com
 fresh-kind.com
 frontier100-toutiao-lf.fqnovel.com
 frp8r3le9c.com
@@ -2477,6 +2480,7 @@ gg.sonhoo.com
 gg.uuu9.com
 gg86.pinggu.org
 gg88.bj.bcebos.com
+ggai12180cp.com
 ggc.cmvideo.cn
 ggdm1.nhaidu.net
 gggg5.com
@@ -3121,6 +3125,7 @@ jpush.html5.qq.com
 jpush.io
 jpushjd.m.jd.com
 jpushoa.com
+jquery.envi-met.com.cn
 jrclick.jd.com
 jrds.net.cn
 jrltdiu.cn
@@ -4065,6 +4070,7 @@ ojg8sflgl.com
 ojmv.cn
 okhan.net
 okmgy.cn
+okvipbacklink.com
 olc.yodo1api.com
 oldcname.ieasyclick.net
 oldulgk.cn
@@ -4937,6 +4943,7 @@ so.auto999.cn
 soa-vip-ssl.xunlei.com
 soarpower.com
 sobar.baidu.com
+sober.hely.tech
 social-touch.com
 sofire.baidu.com
 sofire.bdstatic.com
@@ -5215,14 +5222,12 @@ target.nxp.com.cn
 target.pwccn.com
 tbm.snssdk.com
 tbsone.imtt.qq.com
-tc-conieer.com
 tc.qzwxrtyk.com
 tc.vbnmhjlp.com
 tc.zxcvbnml.com
 tcbox.baidu.com
 tcdata.fnac.com
 tce.alicdn.com
-tchkcc.cn
 tci.oss-ap-southeast-1.aliyuncs.com
 tdataspace.com
 tdc.qq.com
@@ -5244,7 +5249,6 @@ tencentapigw.com
 testin.cn
 tf.360.cn
 tg.1155t.cn
-tgfyq.cn
 tgw-masdk.3g.qq.com
 tgw-sasdk.3g.qq.com
 th.pinduoduo.com
@@ -5457,6 +5461,7 @@ trk.irco.com.cn
 trk.miltonroy.com.cn
 trk.thomas-pump.cn
 truly0-nisi31.cfd
+truly0-sit7.cfd
 truly1-aut11.cfd
 truly1-quam7.cfd
 truly2-est68.cfd
@@ -5470,6 +5475,7 @@ truly5-voluptates46.cfd
 truly6-sequi12.cfd
 truly7-rerum96.cfd
 truly8-alias34.cfd
+truly8-aut75.cfd
 truly8-et66.cfd
 truly9-blanditiis50.cfd
 truly9-est42.cfd
@@ -5869,7 +5875,6 @@ wmmax.com
 wndj.net
 wnp.com
 wnsmusic.qq.com
-wol-user-analytics.infoplaza.workers.dev
 woniu.com
 woocall.sina.com.cn
 woodpecker.uc.cn
@@ -5937,6 +5942,7 @@ www.v61.com
 www.wowjs.1www.cn
 www.wowostar.cn
 www.xpdyqax.cn
+www.yuyue008.cn
 www.zhaohainan.cn
 www2.info.renesas.cn
 www5.oss-cn-hangzhou.aliyuncs.com
