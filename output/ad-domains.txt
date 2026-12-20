@@ -1,4 +1,4 @@
-# Updated: 2026-12-19 20:52 UTC | Domains: 6215 | Source version: 20261219215745-c3b8a09
+# Updated: 2026-12-20 21:05 UTC | Domains: 6227 | Source version: 20261221035313-6a4dddd
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -69,6 +69,7 @@
 1sapp.com
 1tlm.cn
 1tvg524vih.com
+1wkg.cn
 2.haoxue360.com
 20091222.com
 2009dddd.cn
@@ -116,6 +117,7 @@
 3gimg.qq.com
 3hg6yh6h0.com
 3is34bpqs4.com
+3p.ampproject.net
 3p8801.co
 3pf2kwmc3g.com
 3q3l.cn
@@ -147,6 +149,7 @@
 54kefu.net
 55.la
 555sq.com.cn
+5566333.cn
 55726zubo56686.com
 5646.cn
 56hj.cn
@@ -251,6 +254,7 @@ a.oh100.com
 a.qunzou.com
 a.rohde-schwarz.com.cn
 a.tiyuxiu.com
+a.wifi33.com
 a.xywy.com
 a.yellowurl.cn
 a.youdao.com
@@ -506,6 +510,7 @@ adcs-ue.myappsget.com
 adcs.myappsget.com
 addata.jd.com
 addon.dolphin-browser.com
+addsoprtoutlet.shop
 adexpo.tencentmusic.com
 adfilter.imtt.qq.com
 adfunlink.com
@@ -842,6 +847,7 @@ ai.taobao.com
 aicleaner.shouji.360.cn
 aihaoduo.cn
 ailvgo.com
+airmb.com
 aiseet.aa.atianqi.com
 aisnj.cn
 aivaylaco.com
@@ -2271,6 +2277,7 @@ events-drru.op.dbankcloud.com
 events-drru.op.dbankcloud.ru
 events-drru.op.hicloud.com
 events.baicizhan.com
+events.op.hicloud.com
 eventv1.leidong.rayenergytech.com
 evzxcry.bond
 ex-adreq-asia.vivoglobal.com
@@ -2654,6 +2661,7 @@ hao.360.cn
 hao123.xywy.com
 haostat.qihoo.com
 haozhuangji.com
+happybao.com.cn
 hapying.com
 hashnest.com
 hb-af-us-central1.outfit7.com
@@ -2798,7 +2806,6 @@ hub5pnc.sandai.net
 hub5u.sandai.net
 hubble.netease.com
 hubcloud.com.cn
-hubstat.sandai.net
 hugelog.fcbox.com
 hui.sohu.com
 huichuan-mc.sm.cn
@@ -3277,6 +3284,7 @@ l3j3glzp6g.com
 lai-1451610695.cos.ap-guangzhou.myqcloud.com
 laiqukeji.com
 lamtinchina.com
+lanfw.com
 laomaotao.net
 lbprjdi.cn
 lbsycw.com
@@ -3751,6 +3759,7 @@ miav-cse.avlyun.com
 mibi.xiaomi.com
 micro-xdb.com
 microad-cn.com
+mid4.linkedin.com
 midas.gtimg.cn
 midinfo.baofeng.com
 miduoke.net
@@ -3968,7 +3977,6 @@ neirong.funshion.com
 nejmqianyan.cn
 net.daraz.lk
 net.daraz.pk
-netflixapp.com.cn
 netstat.yunnan.cn
 networkbench.com
 new.915yzt.cn
@@ -3998,6 +4006,7 @@ norma-external-collect.meizu.com
 notice.game.xiaomi.com
 notify.pray.com
 notify.sec.miui.com
+novabeyond.com
 noyvyv.bosonshop.com
 npgjij.cn
 nq6jitu4y.com
@@ -4282,7 +4291,6 @@ pms.mb.qq.com
 pmvlwjy.cn
 pnrt-stsdk.vivo.com.cn
 po.funshion.com
-po1c0tw4b2.com
 polaris.zijieapi.com
 polaris3-normal-gl2.zijieapi.com
 polaris3-normal-hl.zijieapi.com
@@ -4419,6 +4427,7 @@ qf51ho9qtz.com
 qfcdgy.cn
 qguwoq.cn
 qh7ptb6mc.com
+qhdjhsc.com
 qhkxs.cn
 qianclick.baidu.com
 qienews.cn
@@ -4439,6 +4448,7 @@ qooic.com
 qpb.sohu.com
 qpb0.sohu.com
 qpb1.sohu.com
+qpb1.sohu.com.cname209.yjs-cdn.com
 qq2tdd0xx.com
 qqdata.ab.qq.com
 qqlogo.qq.com
@@ -4576,6 +4586,7 @@ rtb-uswest-ak.solomath.com
 rtb.adxsenmeng.com
 rtb.julang.taobao.com
 rtbasia.com
+rtbmax.com
 rtbwave.com
 rtlog3-applog-hl.amemv.com
 rtlog3-applog-hl.fqnovel.com
@@ -5228,6 +5239,7 @@ tc.zxcvbnml.com
 tcbox.baidu.com
 tcdata.fnac.com
 tce.alicdn.com
+tchkcc.cn
 tci.oss-ap-southeast-1.aliyuncs.com
 tdataspace.com
 tdc.qq.com
@@ -5249,6 +5261,7 @@ tencentapigw.com
 testin.cn
 tf.360.cn
 tg.1155t.cn
+tgfyq.cn
 tgw-masdk.3g.qq.com
 tgw-sasdk.3g.qq.com
 th.pinduoduo.com
@@ -5386,7 +5399,6 @@ trace.zhiyan.tencent-cloud.net
 tracelog-debug.qquanquan.com
 track-ger.aqara.com
 track.58.com
-track.bluexad.ai
 track.concur.cn
 track.easeus.com
 track.hujiang.com
@@ -5848,7 +5860,6 @@ wenxue.youzhicn.com
 wetelemetry.weixin.qq.com
 whfpbc.99.com.cn
 widget.weibo.com
-wifi33.com
 win.down.55kantu.com
 winads.cn
 winbaicai.com
@@ -6027,6 +6038,7 @@ xssncc2tv.com
 xt8esrr.com
 xtianqi.com.cn
 xtjpdfr.cn
+xtwjx.cn
 xuan5.com
 xue.zbyw.cn
 xueaaaw.cn
