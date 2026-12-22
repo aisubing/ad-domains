@@ -1,4 +1,4 @@
-# Updated: 2026-12-20 21:05 UTC | Domains: 5969 | Source version: 20261221035313-6a4dddd
+# Updated: 2026-12-22 00:03 UTC | Domains: 5965 | Source version: 20261222014414-1c78c31
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -253,7 +253,6 @@ a.oh100.com
 a.qunzou.com
 a.rohde-schwarz.com.cn
 a.tiyuxiu.com
-a.wifi33.com
 a.xywy.com
 a.yellowurl.cn
 a.youdao.com
@@ -1121,6 +1120,7 @@ app-log-oversea.immomo.com
 app-log.dewu.com
 app-measurement.com
 app-monitor.ele.me
+app.3987.com
 app.aflink.com
 app.aplus.pptv.com
 app.log.nf.migu.cn
@@ -1398,7 +1398,6 @@ boryin.net
 bowo666.com
 box.pandora.xiaomi.com
 br-p.vivoglobal.com
-br.tv.global.mi.com
 brandadsstatic.vivo.com.cn
 brandshow.58.com
 brc.aigrammar.net
@@ -1572,7 +1571,6 @@ clickm.fang.com
 clickn.fang.com
 client-api.ele.me
 client-monitor.tantanapp.com
-clientlog.wanmei.com
 clk-m.joybuy.com
 clkads.com
 clkservice.youdao.com
@@ -1710,7 +1708,6 @@ cpro.bdrmb.cn
 cpro.zol.com.cn
 cps.360buy.com
 cpux.gmud.top
-cr.tv.global.mi.com
 crash.rednote.life
 crash.rnote.com
 crash.rnote.com.eo.dnse0.com
@@ -1841,7 +1838,6 @@ ddr.b580ace0535.com
 de-gdpr-err-up.vivoglobal.com
 de.as.pptv.com
 de.pandora.xiaomi.com
-de.tv.global.mi.com
 dealmart-eu.shop
 deeplink.locokids.cn
 deliver.kuwo.cn
@@ -2107,7 +2103,6 @@ error-code.jftechws.com
 error.72.chat
 error.taobao.com.danuoyi.tbcache.com
 errortracking.snapp.site
-es.tv.global.mi.com
 esa-reg-eup.myoppo.com
 et.tanx.com
 ethan.wang
@@ -2408,7 +2403,6 @@ go.eml.l-com.cn
 go.hangzhou.com.cn
 go.tuev.cn
 goblin.hupu.com
-gocye.com
 godloveme.cn
 goe.edm.globalsources.com
 goforandroid.com
@@ -2456,9 +2450,7 @@ grs-dbankcloud-com-dre.region.dbankedge.cn
 grs-iot.platform.dbankcloud.cn
 grs-iot.platform.dbankcloud.com
 grs-iot.platform.dbankcloud.ru
-grs-pub.platform.dbankcloud.cn
 grs-pub.platform.dbankcloud.com
-grs-pub.platform.dbankcloud.ru
 grs.dbankcloud.asia
 grs.dbankcloud.cn
 grs.dbankcloud.com
@@ -2667,6 +2659,7 @@ hub5pnc.sandai.net
 hub5u.sandai.net
 hubble.netease.com
 hubcloud.com.cn
+hubstat.sandai.net
 hugelog.fcbox.com
 hui.sohu.com
 huichuan-mc.sm.cn
@@ -2950,6 +2943,7 @@ jf2v.mnpool.cn
 jge342-dp9vrjz24m7e.edgeone.dev
 jhzfwl.cn
 jiankongbao.com
+jianyihang.com
 jiaoben.ganji.cn
 jiaopei.com
 jieanguoji.com
@@ -3772,7 +3766,6 @@ mx.tv.global.mi.com
 mxana.tacool.com
 my-hr.cn
 my-material.zone1.meitudata.com
-my.tv.global.mi.com
 mya2pg8cdg.com
 mycleanmymac.com
 mydisplay.ctfile.com
@@ -3919,6 +3912,7 @@ onelnk.com
 onezapp.com
 online.hnoexpo.com
 online.sh.cn
+onlinedown.net
 onrt-stsdk.vivo.com.cn
 onrt-stsdk.vivoglobal.com
 onzj79fce.com
@@ -4106,6 +4100,7 @@ pms.mb.qq.com
 pmvlwjy.cn
 pnrt-stsdk.vivo.com.cn
 po.funshion.com
+po1c0tw4b2.com
 polaris.zijieapi.com
 polaris3-normal-gl2.zijieapi.com
 polaris3-normal-hl.zijieapi.com
@@ -4258,7 +4253,6 @@ qpb.sohu.com
 qpb0.sohu.com
 qpb1.sohu.com
 qpb1.sohu.com.cname209.yjs-cdn.com
-qq2tdd0xx.com
 qqdata.ab.qq.com
 qqlogo.qq.com
 qqqwww2222222.tos-cn-shanghai.volces.com
@@ -4397,6 +4391,7 @@ rtlog3-applog-lf.toutiaoapi.com
 rtlog3-applog-lq.amemv.com
 rtlog3-applog-lq.fqnovel.com
 rtlog3-applog-lq.toutiaoapi.com
+rtlog3-applog.fqnovel.com
 rtlog5-applog-hl.fqnovel.com
 rtlog5-applog-lf.fqnovel.com
 rtlog5-applog-lq.fqnovel.com
@@ -4535,7 +4530,6 @@ sdkoptedge.chinanetcenter.com
 sdksp.video.qq.com
 sdn.kugou.com
 sdzhongke.cn
-se.tv.global.mi.com
 sea-log-rcv.vansound.com
 sea.napi.ucweb.com
 sea.net.edu.cn
@@ -5254,6 +5248,7 @@ truly4-totam99.cfd
 truly5-nulla49.cfd
 truly5-voluptates46.cfd
 truly6-sequi12.cfd
+truly7-perferendis75.cfd
 truly7-rerum96.cfd
 truly8-alias34.cfd
 truly8-aut75.cfd
@@ -5292,6 +5287,7 @@ txscn.cn
 ty.cn
 tz.sec.xiaomi.com
 tzcfyre.cn
+u.360.cn
 u.api.look.360.cn
 u.dxsvr.com
 u.uc123.com
@@ -5574,6 +5570,7 @@ wangsu-smetrics.redhat.com.edgekey.net
 wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net
 wanproxy.127.net
 warezkeeper.com
+watchmovies.just4umedia.com
 wbapp.mobile.sina.cn
 wbclick.mobile.sina.cn
 wbesryx.cn
@@ -5887,7 +5884,6 @@ yunshipei.com
 yunxish.com
 yvdb.cn
 ywkkmze.cn
-yxwg21lyyn.com
 yyapp-mlog.bigda.com
 yylady.cn
 yystzl.cn
