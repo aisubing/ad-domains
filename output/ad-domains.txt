@@ -1,4 +1,4 @@
-# Updated: 2026-12-22 22:44 UTC | Domains: 6209 | Source version: 20261223051906-cc2f61a
+# Updated: 2026-12-23 22:34 UTC | Domains: 6218 | Source version: 20261224050938-56d9207
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -346,6 +346,7 @@ ad-log.didiglobal.com
 ad-ops.cdn.bcebos.com
 ad-plus.cn
 ad-pool.shiyuegame.com
+ad-r.soulapp.cn
 ad-scope.com.cn
 ad-sdk-config.youdao.com
 ad-sdk.altamob.xiaoying.co
@@ -846,7 +847,6 @@ ai.taobao.com
 aicleaner.shouji.360.cn
 aihaoduo.cn
 ailvgo.com
-airmb.com
 aiseet.aa.atianqi.com
 aisnj.cn
 aivaylaco.com
@@ -963,6 +963,7 @@ analytics.umetrip.com
 analytics.umetrip.com.c.vedcdnlb.com
 analytics.wangzhanmao.com
 analytics.wanmei.com
+analytics.webproxy.idc.chinamobile.com
 analytics.weilanx.com
 analytics.wondershare.cc
 analytics.woozooo.com
@@ -1597,6 +1598,7 @@ china-jhy.cn
 china-sxw.net
 chinaciaf.org
 chiq-cloud.com
+chixiatech.com
 cholor201015.cn
 chshcms.net
 cig.com.cn
@@ -1632,6 +1634,7 @@ clickm.fang.com
 clickn.fang.com
 client-api.ele.me
 client-monitor.tantanapp.com
+clientlog.wanmei.com
 clk-m.joybuy.com
 clkads.com
 clkservice.youdao.com
@@ -1677,6 +1680,7 @@ cnlr.thepornstar.com
 cnuspider.yuanshen.com
 cnzz.cn
 cnzz.com
+co-album-api.vivoglobal.com
 co-cota.vivoglobal.com
 co-domaincfg.vivoglobal.com
 co-onrt-stsdk.vivoglobal.com
@@ -1693,6 +1697,9 @@ code.ditiezu.net
 code.geonamebase.com
 code.wenbanzhu.com
 coletelor-fancorier.my
+collect-ca.moomoobull.com.eo.dnse2.com
+collect-my.moomoobull.com.eo.dnse2.com
+collect-sg.moomoobull.com.eo.dnse2.com
 collect.alipay.com
 collect.babybus.com
 collect.camera360.com
@@ -1883,6 +1890,7 @@ data.ajo-stage.srv.smart.com
 data.bilibili.com
 data.chsmarttv.com
 data.dev-notifications.future.smart.com
+data.game.xiaomi.com
 data.hicloud.com
 data.info.smart.com
 data.marketing.smart.com
@@ -2204,6 +2212,7 @@ error.72.chat
 error.taobao.com.danuoyi.tbcache.com
 errortracking.snapp.site
 ers.baidu.com
+es.tv.global.mi.com
 esa-reg-eup.myoppo.com
 et.tanx.com
 ethan.wang
@@ -2435,7 +2444,6 @@ game.subway.uu.cc
 game.weibo.cn
 game3.down.sandai.net
 gameanalytics.com
-gamebox.sec.miui.com
 gamelogs-ttxq.tataxingqiu.com
 gangda.info
 ganjituiguang.ganji.com
@@ -2776,14 +2784,6 @@ htyzs.cn
 hu.tv.global.mi.com
 huabian.com
 huafu88.com
-huangguo-ai1.cn
-huangguo-go2.cn
-huangguo-go9.cn
-huangguo-hub7.cn
-huangguo-max10.cn
-huangguo-play1.cn
-huangguo-plus8.cn
-huangguo-tv7.cn
 huanle97.com
 huanqiucaijing.cn
 huaqiss.cn
@@ -3027,7 +3027,6 @@ ios-informationplatform.wps.cn
 ios-pclog.3u.com
 ios-pclog.i4.cn
 ios.bugly.tencent.com
-iot-cn-logser.realme.com
 iot-eu-logser.realme.com
 iot-in-logser.realme.com
 iot-logser.realme.com
@@ -3276,7 +3275,6 @@ l3j3glzp6g.com
 lai-1451610695.cos.ap-guangzhou.myqcloud.com
 laiqukeji.com
 lamtinchina.com
-lanfw.com
 laomaotao.net
 lbprjdi.cn
 lbsycw.com
@@ -3318,6 +3316,7 @@ lifestyle.tradeshow.globalsources.com
 limitlessdubai-dp8oxsl60kva.edgeone.dev
 line1-log.biligame.net
 line3-adscore-api.biligame.net
+lingd.cn
 lingjunedu.com
 link.guoqi365.com
 link.infineon.cn
@@ -3592,7 +3591,6 @@ lwlqsgr.cn
 lxcdn.dl.files.xiaomi.net
 lycjsix.cn
 lydownload.net
-lymxj.com
 lyszsz.cn
 m-adash.m.taobao.com
 m.38xs.com
@@ -3790,6 +3788,7 @@ mlog.wangsu.com
 mlog.wangsu.com.wswebcdn.com
 mm.maxthon.cn
 mm.paizi.net
+mm.tv.global.mi.com
 mm2027.oss-cn-hangzhou.aliyuncs.com
 mmftdt.com
 mmgame.qpic.cn
@@ -3935,6 +3934,7 @@ mx.tv.global.mi.com
 mxana.tacool.com
 my-hr.cn
 my-material.zone1.meitudata.com
+my.tv.global.mi.com
 mya2pg8cdg.com
 mycleanmymac.com
 mydisplay.ctfile.com
@@ -4427,7 +4427,6 @@ qienews.cn
 qijpaih.cn
 qingcdn.com
 qishui-douyln.com.cn
-qishui-vip.com.cn
 qishui.bj.cn
 qixiwangluo.com
 qiyou.com
@@ -4441,7 +4440,6 @@ qooic.com
 qpb.sohu.com
 qpb0.sohu.com
 qpb1.sohu.com
-qpb1.sohu.com.cname209.yjs-cdn.com
 qqdata.ab.qq.com
 qqlogo.qq.com
 qqqwww2222222.tos-cn-shanghai.volces.com
@@ -4696,6 +4694,7 @@ sd6hon.cn
 sdac.lenovomm.com
 sdata.chatglm.cn
 sdd.hi1718.com
+sdfp.snssdk.com
 sdk-ab-config.qquanquan.com
 sdk-cache.video.ptqy.gitv.tv
 sdk-config.tanx.com
@@ -4730,6 +4729,7 @@ sdkconfig.xiaomi.com
 sdkinit.taobao.com
 sdklog.uu.cc
 sdkoptedge.chinanetcenter.com
+sdkserver-dra.op.hicloud.com
 sdksp.video.qq.com
 sdn.kugou.com
 sdzhongke.cn
@@ -4798,6 +4798,7 @@ sentry.grtcloud.net
 sentry.gryphline.com
 sentry.heytea-co.com.e.aliyunwaf5.com
 sentry.ituchong.com
+sentry.joybest.com.cn
 sentry.jtexpress.com.cn
 sentry.kuaishou.com
 sentry.meitu-int.com
@@ -4887,6 +4888,7 @@ sjds.net
 sjh.baidu.com
 sjoy7rq.cn
 skdisplay.jd.com
+skwmw.cn
 sl-log.oray.net
 sla-media.immomo.com
 slb-p2p.vcloud.ks-live.com
@@ -5089,7 +5091,6 @@ statistical-report.djiservice.org
 statistics.gd.gov.cn
 statistics.qcc.com
 stats-api-we-01.tange365.com
-stats-cdn.polyspeak.ai
 stats-sdk.tange365.com
 stats.autohome.com.cn
 stats.centbrowser.cn
@@ -5473,16 +5474,19 @@ truly4-enim72.cfd
 truly4-sit45.cfd
 truly4-totam99.cfd
 truly5-nulla49.cfd
+truly5-praesentium82.cfd
 truly5-voluptates46.cfd
 truly6-sequi12.cfd
 truly7-perferendis75.cfd
 truly7-rerum96.cfd
+truly8-ad24.cfd
 truly8-alias34.cfd
 truly8-aut75.cfd
 truly8-et66.cfd
 truly9-blanditiis50.cfd
 truly9-est42.cfd
 truly9-id80.cfd
+truly9-sit18.cfd
 truly9-ut41.cfd
 trustutn.org
 ts166.net
@@ -5493,6 +5497,7 @@ tui.weibo.com
 tuia.cn
 tuiguang.meitu.com
 tuijian.baidu.com
+tulaoshi.com
 tumeite.cn
 tunion-api.m.taobao.com
 turbo-guacamole-dpb52cl90u4w.edgeone.dev
@@ -5525,6 +5530,7 @@ u8.hujiang.com
 u88.cn
 ua.tv.global.mi.com
 uapi.ads.heytapmobi.com
+uba.huaweicloud.com
 ubacollect-drcn.cloud.dbankcloud.cn
 ubt-sin.tripcdn.com
 ubxqerc.cn
@@ -5577,6 +5583,7 @@ ulogs2.ksapisrv.com
 ulogvg.gifshow.com
 ultrapay.net
 umami.huexef.cn
+umami.ihuyi.com
 umami.ikxin.com.a1.initdd.com
 umami.kevinliu.cn
 umami.kiz.ac.cn
@@ -5743,6 +5750,7 @@ vid12060hl.com
 video-ad.sm.cn
 video-dsp.pddpic.com
 video.dispatch.tc.qq.com
+video.kts.g.mi.com
 video.market.xiaomi.com
 video.upqzfile.com
 video231.oss-cn-beijing.aliyuncs.com
@@ -5975,6 +5983,7 @@ xhxtdjx.com
 xhyktech.com
 xianshangzixun.com
 xianshangzixun.net
+xiaobaixitong.com
 xiaojifly.cn
 xiaomifood.cn
 xiaoxiuapp.com
