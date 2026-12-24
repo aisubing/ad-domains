@@ -1,4 +1,4 @@
-# Updated: 2026-12-23 22:34 UTC | Domains: 6218 | Source version: 20261224050938-56d9207
+# Updated: 2026-12-24 22:29 UTC | Domains: 6198 | Source version: 20261225051121-6fcfbba
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -265,7 +265,6 @@ a1.bajiu.cn
 a1.cyyangqiguan.com
 a1.itc.cn
 a1.lshou.com
-a1.tbuz.com.cn
 a2.xinhuanet.com
 a2pfs5k90i.com
 a2put.chinaz.com
@@ -371,7 +370,6 @@ ad.ah.jrgphq.cn
 ad.api.3g.tudou.com
 ad.api.3g.youku.com
 ad.api.moji.com
-ad.baihemob.com
 ad.bczcdn.com
 ad.bignox.com
 ad.bn.netease.com
@@ -468,7 +466,6 @@ ad.zuimeitianqi.com
 ad1.beareyes.com.cn
 ad123.ynet.com
 ad4.sina.com.cn
-ad688.com
 ad7.com
 ada.baidu.com
 adadmin.house365.com
@@ -1119,7 +1116,6 @@ api5-normal-quic-lf.ixigua.com
 apidns.kwd.inkuai.com
 apien.ldmnq.com
 apihb6.ksapisrv.com
-apikey.map.qq.com
 apilog-web.acfun.cn
 apilog.qbb6.com
 apisgame.iqiyi.com
@@ -1397,7 +1393,6 @@ beyondcompare.cc
 bga100.cn
 bgg.baidu.com
 bgzxvex.cn
-bh3-sdk-os-static.hoyoverse.com
 bhabanagarafoundation.org
 bhaoea.cn
 bhwkju.vivo.com
@@ -1406,7 +1401,6 @@ bi.manhuaren.com
 bi.yeshen.com
 bianxian.com
 bid.buluken.com
-bid.shanghailingye.cn
 bidder.dsp.outfit7.com
 bidder.mdspinc.com
 biddingx.com
@@ -1570,7 +1564,6 @@ cdp.cloud.unity.cn
 cdu.cc
 cdxyb.cn
 cee1.iteye.com
-ceremony79.com
 ceshi127722.obs.cn-north-4.myhuaweicloud.com
 cf1p.nvshengjie.cn
 cfg.imtt.qq.com
@@ -1696,6 +1689,7 @@ cod.southmoney.com
 code.ditiezu.net
 code.geonamebase.com
 code.wenbanzhu.com
+codenow.cn
 coletelor-fancorier.my
 collect-ca.moomoobull.com.eo.dnse2.com
 collect-my.moomoobull.com.eo.dnse2.com
@@ -1732,6 +1726,7 @@ connect-dra.map.dbankcloud.com
 connect-drcn.dbankcloud.cn
 connect-dre.dbankcloud.cn
 connect-dre.hispace.hicloud.com
+connect-dre.map.dbankcloud.com
 connect-drru.dbankcloud.cn
 connect-drru.hispace.dbankcloud.cn
 connect-drru.hispace.dbankcloud.ru
@@ -1760,11 +1755,9 @@ countly-rel-usa.haimacloud.com
 countly.dev.chnapss.com
 countly.growatt.com
 countly.haimawan.com
-countly.ulanzistudio.com
 countpvn.light.fang.com
 countubn.light.soufun.com
 cp.7y7.com
-cp.oupeng.com
 cp.qbaobei.com
 cp2.eastmoney.com
 cp7iys8fp.com
@@ -1780,6 +1773,7 @@ cps.360buy.com
 cpu.baidu.com
 cpucdn.baidu.com
 cpux.gmud.top
+cr.tv.global.mi.com
 crab.baidu.com
 crash.163.com
 crash.rednote.life
@@ -1972,7 +1966,6 @@ dhllrstoaw.cc
 dhlrrstoaw.cc
 dhlrsstoaw.cc
 dhlrsttoaw.cc
-dialogue32.com
 diannaodian.com
 dianru.com
 dianying-1304791696.cos.ap-shanghai.myqcloud.com
@@ -2008,7 +2001,6 @@ dm.gucheng.com
 dm.pstatp.com
 dm.sanwen.net
 dm.toutiao.com
-dm.xiazaibao.xunlei.com
 dm.zjut.cc
 dmapp.youku.com
 dmm.aizhan.com
@@ -2138,6 +2130,7 @@ e.qq.com
 e.tapdb.ap-sg.tapapis.com
 e.weather.com.cn
 e818.com.cn
+eagllwin.com
 eap.big5.enorth.com.cn
 eap.enorth.com.cn
 earmasterchina.cn
@@ -2525,7 +2518,6 @@ gls-gminds.click
 gls-groupc.click
 glwxw.net
 gma.alicdn.com
-gndrzx.cn
 go.bigo.tv
 go.eml.l-com.cn
 go.hangzhou.com.cn
@@ -2708,6 +2700,7 @@ hkkeafj.cn
 hkrpg-log-upload-os.hoyoverse.com
 hkrpg-log-upload.mihoyo.com
 hl.dyq.cn
+hljbys.org.cn
 hll912-1484535448.cos.ap-hongkong.myqcloud.com
 hlog.bigda.com
 hlstlyy.com
@@ -2818,7 +2811,6 @@ hw-v2-web-player-tracker.biliapi.net
 hwa.his.huawei.com
 hwpub-s01-drcn.cloud.dbankcloud.cn
 hwth.log.slb.avlyun.com
-hxgirl.cn
 hy.huangye88.com.cn
 hy.huangye88.net
 hybrid.miniapp.taobao.com
@@ -3002,7 +2994,6 @@ info.thermoscientific.cn
 info.wps.cn
 infocenter.meizu.com
 ini.update.360safe.com
-inland-sdklog.trtc.tencent-cloud.com
 inmobi.cn
 inmobicdn.cn
 inmobicdn.net
@@ -3012,7 +3003,6 @@ inping.com
 insight.mintel.com
 insight.ucweb.com
 install.kugou.com
-institution2.com
 instreet.cn
 integrityoutpost.shop
 intely.cn
@@ -3027,6 +3017,7 @@ ios-informationplatform.wps.cn
 ios-pclog.3u.com
 ios-pclog.i4.cn
 ios.bugly.tencent.com
+iot-cn-logser.realme.com
 iot-eu-logser.realme.com
 iot-in-logser.realme.com
 iot-logser.realme.com
@@ -3526,7 +3517,6 @@ loggw.alipay.com
 loggw.alipay.com.cn
 loggw.alipaydns.com
 logical-azure-prshdbmj.edgeone.dev
-login.paddlewaver.com
 logl.oss-us-east-1.aliyuncs.com
 logoshejishi.com
 logrcv.adseyeservice.com
@@ -3647,7 +3637,6 @@ matomo.meldingcloud.com.w.cdngslb.com
 matomo4397.123245.com
 matomov5.ltntec.com
 matwbp.iask.sina.com.cn
-max-files.oupeng.com
 max3d.cc
 mazarine-ap.com
 mazu.3g.qq.com
@@ -3750,7 +3739,6 @@ miav-cse.avlyun.com
 mibi.xiaomi.com
 micro-xdb.com
 microad-cn.com
-mid4.linkedin.com
 midas.gtimg.cn
 midinfo.baofeng.com
 miduoke.net
@@ -3982,11 +3970,9 @@ ng-vn-notice.gameitop.com
 ng2y405w3y.com
 nh3q4ucdlb.com
 nhcdn.cn
-nhnsoh.cn
 nhuk707eex.com
 nike666.com
 ninebox.cn
-niuk12020gi.com
 njzyjy.cn
 nkscdn.com
 nl-rcd.iqiyi.com
@@ -3999,7 +3985,6 @@ notify.pray.com
 notify.sec.miui.com
 novabeyond.com
 noyvyv.bosonshop.com
-npgjij.cn
 nq6jitu4y.com
 nrjzkj.cn
 nryqr.cn
@@ -4138,7 +4123,6 @@ other.v.duowan.com
 ott-v0-al.data.mgtv.com
 ott.v1.data.mgtv.com
 ottl7-l2.pandora.xiaomi.com
-oumax.oupeng.com
 ourl.cn
 outlookdformocummentorder-dpd1m72zp826.edgeone.dev
 ouyaoxiazai.com
@@ -4231,6 +4215,7 @@ pcweb.v1.mgtv.com
 pdfxd.com
 pdhhmf.cn
 pdns.nudt.edu.cn
+penaikaucmu.net
 pengauto.cn
 penxiangge.com
 pepnsnq.cn
@@ -4347,7 +4332,6 @@ ptgdb.cn
 ptmabek.cn
 ptmind.com
 ptzpaxq7bu.com
-pub.aplus.pptv.com
 pub.funshion.com
 pub.se.360.cn
 publish-pic-cpu.baidu.com
@@ -4360,7 +4344,6 @@ puma-api.ptqy.gitv.tv
 puma.api.iqiyi.com
 pups.baidu.com
 pups.bdimg.com
-purpose36.com
 push-ads-cn.heytapmobi.com
 push.app.autohome.com.cn
 push.douban.com
@@ -4865,7 +4848,6 @@ shrobotics.cn
 shuiguo.com
 shuzilm.cn
 shy-breeze-a12b.edmundzola923udg3.workers.dev
-si1.go2yd.com
 sifa.aak7.cn
 sig.ig.com
 sigma-agentlog-mumusdk.proxima.nie.netease.com
@@ -4895,7 +4877,6 @@ slb-p2p.vcloud.ks-live.com
 slog.sina.com.cn
 slotabrosdev.zharev.com
 slotabrosuat.zharev.com
-sm-tc.cn
 smad.ms.zhangyue.net
 smartad.10010.com
 smartcard.apps.coloros.com
@@ -5008,7 +4989,6 @@ stadig.ifeng.com
 stadig0.ifeng.com
 star8.net
 starkgame.zijieapi.com
-startup.oupeng.com
 stat-58home.58che.com
 stat-common.youku.com
 stat-download-ssl.xunlei.com
@@ -5071,7 +5051,6 @@ static.flv.uuzuonline.com
 static.g.iqiyi.com
 static.gaomaer.cn
 static.ichehome.com
-static.paddlewaver.com
 static.ptqy.gitv.tv
 static.qiyi.com
 static.tieba.baidu.com
@@ -5399,7 +5378,6 @@ track.lenovo.com.cn
 track.libii.cn
 track.msadcenter.rfjq.com
 track.oasis.magictavern.com
-track.paddlewaver.com
 track.sgdmobile.com
 track.slideshare.net
 track.sohu.com
@@ -5466,11 +5444,15 @@ trk.thomas-pump.cn
 truly0-nisi31.cfd
 truly0-sit7.cfd
 truly1-aut11.cfd
+truly1-excepturi91.cfd
 truly1-quam7.cfd
 truly2-est68.cfd
 truly3-dolores2.cfd
+truly3-enim14.cfd
 truly3-tempore86.cfd
+truly4-aut93.cfd
 truly4-enim72.cfd
+truly4-modi90.cfd
 truly4-sit45.cfd
 truly4-totam99.cfd
 truly5-nulla49.cfd
@@ -5483,6 +5465,7 @@ truly8-ad24.cfd
 truly8-alias34.cfd
 truly8-aut75.cfd
 truly8-et66.cfd
+truly8-illum97.cfd
 truly9-blanditiis50.cfd
 truly9-est42.cfd
 truly9-id80.cfd
@@ -5501,7 +5484,6 @@ tulaoshi.com
 tumeite.cn
 tunion-api.m.taobao.com
 turbo-guacamole-dpb52cl90u4w.edgeone.dev
-turbo2sdk-push.oupeng.com
 tuxi.com.cn
 tv.weixin.pandora.xiaomi.com
 tvabqt.cn
@@ -5623,6 +5605,7 @@ unionsy.com
 unitelogreport.reader.qq.com
 unityads.unitychina.cn
 untitled.dwstatic.com
+unypud.cn
 uodoo.com
 up-hl.3g.qq.com
 up.qingdaonews.com
@@ -5742,7 +5725,6 @@ vcs.zijieapi.com
 vda.17173.com
 veepai-device-log.eye4.cn
 very-silver-32kzr2mk.edgeone.dev
-vhgu5ivtew.com
 vhs.wwstat.com
 vhs.wwstat.com.eo.dnse0.com
 vhwrju18p.com
@@ -5945,6 +5927,7 @@ www.ttyyuuoo.com
 www.v61.com
 www.wowjs.1www.cn
 www.wowostar.cn
+www.xingpingmaoyi.cn
 www.xpdyqax.cn
 www.yuyue008.cn
 www.zhaohainan.cn
@@ -6002,13 +5985,11 @@ xiuxiu.android.dl.meitu.com
 xiyouence.com
 xjkugh.waterdropfilter.com
 xjl2ts2q6a.com
-xjx11221ts.com
 xkmwxwy.cn
 xlog.jd.com
 xlog.snssdk.com
 xls.go.sohu.com
 xmaterial.tu.qq.com
-xml-v4.paddlewaver.com
 xmlsxar.cn
 xmywlyh.cn
 xn--2qu92fhtxsxexqab.xn--fiqs8s
@@ -6152,7 +6133,6 @@ za-p.vivoglobal.com
 za.tv.global.mi.com
 zamplus.com
 zanox.com.cn
-zantainet.com
 zasc-cota.vivoglobal.com
 zasc-domaincfg.vivoglobal.com
 zasc-err-up.vivoglobal.com
