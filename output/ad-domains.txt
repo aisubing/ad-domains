@@ -1,4 +1,4 @@
-# Updated: 2026-12-25 22:28 UTC | Domains: 6226 | Source version: 20261226051229-2433a55
+# Updated: 2026-12-26 21:23 UTC | Domains: 6228 | Source version: 20261227035958-95cc641
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 008k.com
@@ -149,7 +149,6 @@
 54kefu.net
 55.la
 555sq.com.cn
-5566333.cn
 55726zubo56686.com
 5646.cn
 56hj.cn
@@ -412,6 +411,7 @@ ad.ldplayer.net
 ad.lelongpp.com
 ad.lhyghh.cn
 ad.life.360.cn
+ad.linkedin.com
 ad.lofter.com
 ad.maoyan.com
 ad.mcloud.139.com
@@ -848,6 +848,7 @@ ai.taobao.com
 aicleaner.shouji.360.cn
 aihaoduo.cn
 ailvgo.com
+ainb12251zh.com
 aiseet.aa.atianqi.com
 aisnj.cn
 aivaylaco.com
@@ -1175,6 +1176,7 @@ appadapi.ihuman.com
 appc.baidu.com
 appcfg.v.qq.com
 appconf.heytapdownload.com
+appdriver.cn
 appgiftwall.oss-us-west-1.aliyuncs.com
 apple.www.letv.com
 applk.cn
@@ -1257,7 +1259,6 @@ assp.sohu.com
 astat-bugly-tgw4l.mig.tencent-cloud.net
 astro.awwlrd.cn
 aswlx.cn
-asyn.cn
 at-af.outfit7.com
 at.tv.global.mi.com
 at3.doubanio.com
@@ -1552,6 +1553,7 @@ cdgtw3.guapaijia.com
 cdn-ad.wtzw.com
 cdn-ads.oss-cn-shanghai.aliyuncs.com
 cdn-exp-sg-recommend.pt.xiaomi.com
+cdn-new-ad.wtzw.com
 cdn-plugin-sync-upgrade-juui.hismarttv.com
 cdn.7nsc.cn
 cdn.exp.xiaomi.com
@@ -1574,7 +1576,6 @@ cdp.cloud.unity.cn
 cdu.cc
 cdxyb.cn
 cee1.iteye.com
-ceroppse.click
 ceshi127722.obs.cn-north-4.myhuaweicloud.com
 cf1p.nvshengjie.cn
 cfg.imtt.qq.com
@@ -2670,7 +2671,6 @@ hao.360.cn
 hao123.xywy.com
 haostat.qihoo.com
 haozhuangji.com
-happybao.com.cn
 hapying.com
 hashnest.com
 hb-af-us-central1.outfit7.com
@@ -2937,6 +2937,7 @@ img.alibaba.com
 img.dubyc.com
 img.ferlie.net
 img.ssl.msdk.qq.com
+img.starpc.cn
 img.yangshengtang123.com
 img001.com
 img1.126.net
@@ -3347,10 +3348,6 @@ live.ksapisrv.com
 liveats-vod.video.ptqy.gitv.tv
 livechat.nextop.com
 livemonitor.huan.tv
-livetech.shopee.co.id.txlivecdn.com
-livetech.shopee.com.br.tlivecdn.com
-livetech.shopee.com.br.txlivecdn.com
-livetech.shopee.vn.txlivecdn.com
 livewebbs2pcdn.msstatic.com
 liyelaowu.cn
 ljsyxx.cn
@@ -3641,6 +3638,8 @@ manyou.com
 mapi.m.jd.com
 market.duowan.com
 marketing.alibaba.com
+marketing.net.daraz.lk
+marketing.net.daraz.pk
 mars.jd.com
 masdk.3g.qq.com
 masdkv6.3g.qq.com
@@ -3680,6 +3679,7 @@ mcs.zijieapi.com
 md.tvzhe.com
 mdevstat.qqlive.qq.com
 mdp-usertrace-cn.heytapmobi.com
+medad.med.wanfangdata.com.cn
 media.cheshi-img.com
 media.cheshi.com
 mediation.goog
@@ -3976,8 +3976,6 @@ ndct-data.video.iqiyi.com
 nebula-collector.huawei.com
 neirong.funshion.com
 nejmqianyan.cn
-net.daraz.lk
-net.daraz.pk
 netstat.yunnan.cn
 networkbench.com
 new.915yzt.cn
@@ -4053,6 +4051,7 @@ obus-dcyitai-in.heytapmobi.com
 obus-jssdk-cn.heytapmobi.com
 obv3epx22d.com
 ocd.yodo1api.com
+oeazxrs.bond
 offer.alibaba.com
 offerstrack.net
 offie-wps.com.cn
@@ -4265,6 +4264,7 @@ piccdn.igetget.com
 pics.xgo-img.com.cn
 picture.duokan.com
 pig.pupuapi.com
+pigewang.com.cn
 pimlog.baidu.com
 ping.pinyin.sogou.com
 pingjs.qq.com
@@ -4588,6 +4588,7 @@ rtb.julang.taobao.com
 rtbasia.com
 rtbmax.com
 rtbwave.com
+rtcxzso.bond
 rtlog3-applog-hl.amemv.com
 rtlog3-applog-hl.fqnovel.com
 rtlog3-applog-hl.toutiaoapi.com
@@ -4761,6 +4762,7 @@ seeder.igetget.com
 seiya.tantanapp.com
 sellfox.com
 senbiaojita.com
+senlog.cmpassport.com
 sensors-log.allfootballapp.com
 sensors-log.dongqiudi.com
 sensors.cloud.tencent.com
@@ -4873,6 +4875,7 @@ shrobotics.cn
 shuiguo.com
 shuzilm.cn
 shy-breeze-a12b.edmundzola923udg3.workers.dev
+si1.go2yd.com
 sifa.aak7.cn
 sig.ig.com
 sigma-agentlog-mumusdk.proxima.nie.netease.com
@@ -4895,7 +4898,6 @@ sjds.net
 sjh.baidu.com
 sjoy7rq.cn
 skdisplay.jd.com
-skwmw.cn
 sl-log.oray.net
 sla-media.immomo.com
 slb-p2p.vcloud.ks-live.com
@@ -4963,6 +4965,7 @@ softdl.360tpcdn.com
 softdl4.360.cn
 softstart.kugou.com
 sogo-download.oss-cn-hongkong.aliyuncs.com
+solitaire47.com
 solutions.refinitiv.cn
 somni.aussiespecialist.cn
 somni.australia.cn
@@ -5500,7 +5503,6 @@ trustutn.org
 trxznvd.bond
 ts166.net
 tsearch.snssdk.com
-ttdbh.com
 tuhzjrr.cn
 tui.weibo.com
 tuia.cn
@@ -5524,7 +5526,6 @@ tx-p2p-pull.video-voip.com
 tx-p2p-v2.pull.yximgs.com
 tx-p2p.pull.yximgs.com
 txscn.cn
-ty.cn
 tyh.taobao.com
 tz.sec.xiaomi.com
 tzcfyre.cn
@@ -5786,6 +5787,7 @@ vorluic.cn
 vpic.video.qq.com
 vpsgu.cn
 vrbrothers.com
+vrfgtsd.bond
 vrr.name
 vs.funshion.com
 vsnoon.com
@@ -5817,6 +5819,7 @@ wan.360.cn
 wan.ngx.bdy.gray.jcss.iyunxiao.com
 wan.sogou.com
 wan.youku.com
+wangbiaowangzhan.cn
 wangmeng.baidu.com
 wangsu-smetrics.redhat.com.edgekey.net
 wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net
@@ -6040,7 +6043,6 @@ xssncc2tv.com
 xt8esrr.com
 xtianqi.com.cn
 xtjpdfr.cn
-xtwjx.cn
 xuan5.com
 xue.zbyw.cn
 xueaaaw.cn
