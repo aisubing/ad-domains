@@ -1,36 +1,39 @@
 {
   "source_url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt",
-  "source_version": "20270101000931-5ecffc0",
-  "source_last_modified": "2027/01/01 00:09:31",
-  "generated_at": "2026-12-31T23:10:16Z",
+  "source_version": "20270102002953-bd32e53",
+  "source_last_modified": "2027/01/02 00:29:53",
+  "generated_at": "2027-01-01T23:15:33Z",
   "counts": {
-    "source_lines": 3594,
+    "source_lines": 3843,
     "skipped_lines": 0,
-    "blocked": 3571,
-    "whitelist": 21,
-    "whitelist_from_source": 13,
+    "blocked": 3819,
+    "whitelist": 22,
+    "whitelist_from_source": 14,
     "whitelist_from_local": 8,
     "whitelist_local_added": 8,
-    "removed_exact": 3,
-    "removed_subdomain": 9,
+    "removed_exact": 4,
+    "removed_subdomain": 11,
     "removed_parent": 1,
-    "final_domains": 3558,
-    "lite_domains": 3375,
-    "removed_related": 196
+    "final_domains": 3803,
+    "lite_domains": 3588,
+    "removed_related": 231
   },
   "removed": {
     "exact": [
       "ad.ourgame.com",
+      "sax.sina.com.cn",
       "sobot.com",
       "wan.douyu.com"
     ],
     "subdomain_of_whitelist": [
+      "ac.dun.163yun.com",
       "clientlog.music.163.com",
       "clientlog3.music.163.com",
       "clientlogdep.music.163.com",
       "clientlogsf.music.163.com",
       "countly.mail.163.com",
       "fp-upload.dun.163.com",
+      "httpdns.music.163.com",
       "netapm.music.163.com",
       "sentry.music.163.com",
       "ye.dun.163yun.com"
@@ -53,6 +56,7 @@
     "lenovo.com",
     "mmstat.com",
     "ourgame.com",
+    "sina.com.cn",
     "sobot.com",
     "taobao.com",
     "zhihuishu.com"
